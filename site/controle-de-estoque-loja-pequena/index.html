@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Controle de estoque para loja pequena: o básico que funciona | ERPPro</title>
+<meta name="description" content="Guia prático de controle de estoque para loja pequena: cadastro certo, entrada e saída registradas, estoque mínimo, contagem e indicadores simples. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/controle-de-estoque-loja-pequena/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Controle de estoque para loja pequena: o básico que funciona">
+<meta property="og:description" content="Cadastro padronizado, toda entrada e saída registrada, estoque mínimo e contagem por partes para o número do sistema bater com a prateleira.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Controle de estoque para loja pequena: o básico que funciona",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-01",
+      "author": {"@type": "Person", "name": "Adriano Fernandes"},
+      "publisher": {"@type": "Organization", "name": "ERPPro", "url": "https://erppro.com.br/"},
+      "about": ["controle de estoque", "loja pequena", "estoque mínimo", "sistema para lojas"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Qual o primeiro passo para controlar o estoque de uma loja pequena?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Arrumar o cadastro: cada produto com um código único, descrição padronizada, unidade, custo e preço. Sem cadastro limpo, nenhum controle de entrada e saída fica confiável."}},
+        {"@type": "Question", "name": "De quanto em quanto tempo devo contar o estoque?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Em loja pequena, o ideal é contar um pedaço do estoque toda semana, começando pelos itens que mais vendem e pelos mais caros, e fazer uma contagem geral pelo menos uma vez por ano."}},
+        {"@type": "Question", "name": "Planilha serve para controlar estoque?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Serve para começar, mas depende de alguém lançar cada venda à mão. Quando o caixa e o estoque estão no mesmo sistema, a baixa acontece na própria venda e o saldo fica certo sem retrabalho."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Estoque</span>
+    <h1>Controle de estoque para loja pequena: o básico que funciona</h1>
+    <p>Loja pequena não precisa de controle complicado. Precisa de poucas regras, seguidas todo dia, para o número do sistema bater com o que está na prateleira. Este guia mostra por onde começar.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Por que o estoque da loja pequena sai do controle</h2>
+  <p>Na loja pequena, o dono faz de tudo: atende, compra, recebe fornecedor e fecha o caixa. O estoque costuma ficar "na cabeça", e funciona até o dia em que não funciona mais. O cliente pede um produto que o sistema diz ter três unidades, e a prateleira está vazia. Ou o contrário: a loja compra de novo algo que estava encalhado no depósito.</p>
+  <p>Quase sempre a causa é a mesma: movimentações que acontecem sem registro. A mercadoria entra e ninguém lança a nota, a venda sai no improviso, a peça quebrada vai para o lixo sem baixa, o produto sai para a vitrine e volta sem ninguém conferir. Cada um desses pequenos furos parece inofensivo, mas somados eles fazem o estoque do sistema virar ficção.</p>
+
+  <div class="grid">
+    <div class="card"><h3>💸 Dinheiro parado</h3><p>Produto encalhado é capital que não volta para o caixa e ainda ocupa espaço.</p></div>
+    <div class="card"><h3>🙁 Venda perdida</h3><p>Faltou o item que mais sai e o cliente compra no concorrente da esquina.</p></div>
+    <div class="card"><h3>🧮 Lucro maquiado</h3><p>Sem estoque certo, o custo da mercadoria vendida fica errado e a margem real some.</p></div>
+  </div>
+
+  <h2>Comece pelo cadastro: produto bem cadastrado é meio caminho andado</h2>
+  <p>Não existe controle de estoque com cadastro bagunçado. Se o mesmo produto aparece como "Caneta azul", "CANETA AZ" e "caneta bic azul", cada venda baixa um item diferente e nenhum saldo fica certo. Antes de contar qualquer coisa, arrume a base.</p>
+  <ul class="passos">
+    <li><strong>Um código por produto.</strong> Use o código de barras do fabricante quando existir; quando não existir, crie um código interno e não reaproveite.</li>
+    <li><strong>Descrição padronizada.</strong> Defina uma ordem e siga sempre: tipo, marca, modelo, variação. Exemplo: "Caderno espiral 10 matérias capa dura".</li>
+    <li><strong>Unidade certa.</strong> Decida se o item é vendido por unidade, caixa, quilo ou metro, e compre e venda na mesma lógica (ou registre a conversão).</li>
+    <li><strong>Custo e preço atualizados.</strong> Sem custo, você não sabe quanto vale o estoque nem quanto lucra em cada venda.</li>
+    <li><strong>Categoria e fornecedor.</strong> Ajudam a filtrar relatórios e a montar o pedido de compra na hora certa.</li>
+  </ul>
+  <div class="destaque"><strong>Dica:</strong> não tente arrumar tudo num fim de semana. Comece pelos 50 produtos que mais vendem; eles respondem pela maior parte do faturamento e dos furos.</div>
+
+  <h2>A regra de ouro: toda entrada e toda saída registradas</h2>
+  <p>O saldo do estoque é uma conta simples: o que tinha, mais o que entrou, menos o que saiu. Se uma dessas parcelas falha, o resultado falha junto. Por isso a regra mais importante do guia é esta: nada entra e nada sai sem registro.</p>
+  <table>
+    <tr><th>Movimento</th><th>Como registrar</th><th>Erro comum</th></tr>
+    <tr><td>Compra de fornecedor</td><td>Lançar a nota no dia em que a mercadoria chega, conferindo quantidade contra o pedido</td><td>Guardar a caixa e "lançar depois"</td></tr>
+    <tr><td>Venda no balcão</td><td>Passar sempre pelo caixa, mesmo para cliente conhecido</td><td>Anotar no caderno para passar no fim do dia</td></tr>
+    <tr><td>Troca e devolução</td><td>Registrar a entrada do item devolvido e a saída do novo</td><td>Trocar na mão e deixar o saldo desatualizado</td></tr>
+    <tr><td>Perda, quebra, vencimento</td><td>Dar baixa com motivo, para saber quanto se perde por mês</td><td>Jogar fora sem baixa</td></tr>
+    <tr><td>Uso interno</td><td>Baixa como consumo da loja (sacola, material de limpeza, brinde)</td><td>Pegar da prateleira sem avisar</td></tr>
+  </table>
+  <p>Na prática, o maior aliado aqui é o caixa: quando a venda passa pelo PDV ligado ao estoque, a baixa acontece sozinha, no momento da venda. O trabalho manual fica só para compras, perdas e ajustes, que são poucos por dia.</p>
+
+  <h2>Estoque mínimo: comprar antes de faltar, sem encher o depósito</h2>
+  <p>Estoque mínimo é a quantidade que dispara a recompra. Ele evita os dois extremos: a ruptura (faltou produto) e o excesso (comprou demais "para garantir"). Para calcular sem complicação, use três números:</p>
+  <ul class="passos">
+    <li><strong>Venda média por dia.</strong> Some as vendas do item nos últimos 30 dias e divida por 30.</li>
+    <li><strong>Prazo do fornecedor.</strong> Quantos dias entre fazer o pedido e a mercadoria estar na loja.</li>
+    <li><strong>Folga de segurança.</strong> Alguns dias a mais para atraso de entrega ou pico de venda.</li>
+  </ul>
+  <p>A conta fica assim: <strong>estoque mínimo = venda média por dia × (prazo do fornecedor + dias de folga)</strong>. Exemplo: um item que vende 4 unidades por dia, com fornecedor que entrega em 5 dias e folga de 3 dias, tem estoque mínimo de 32 unidades. Chegou em 32, é hora de pedir.</p>
+  <div class="destaque"><strong>Atenção:</strong> revise o mínimo quando a venda mudar de patamar. Datas sazonais (volta às aulas, Dia das Mães, Natal) pedem um mínimo maior nas semanas anteriores.</div>
+
+  <h2>Contagem sem fechar a loja: conferir um pouco toda semana</h2>
+  <p>Mesmo com tudo registrado, sempre aparece diferença: erro de digitação, produto trocado na prateleira, furto. A contagem é o que corrige o sistema e, principalmente, mostra onde está o problema. O jeito mais leve para loja pequena é contar por partes:</p>
+  <ul class="passos">
+    <li><strong>Divida a loja em setores</strong> (corredor, prateleira, categoria) e monte um calendário para passar por todos ao longo do mês.</li>
+    <li><strong>Priorize o que importa:</strong> itens que mais vendem, mais caros e mais fáceis de sumir são contados com mais frequência.</li>
+    <li><strong>Conte sem olhar o saldo do sistema.</strong> Quem conta anota o que vê; a comparação vem depois, para ninguém "ajustar" o número de cabeça.</li>
+    <li><strong>Investigue antes de ajustar.</strong> Diferença grande pode ser nota não lançada ou venda no código errado; corrija a causa, não só o número.</li>
+    <li><strong>Registre o ajuste com motivo</strong> e acompanhe mês a mês se as diferenças estão diminuindo.</li>
+  </ul>
+
+  <h3 style="margin-top:32px;font-size:1.2rem;color:var(--azul-escuro)">Indicadores simples para acompanhar todo mês</h3>
+  <p>Não precisa de painel cheio de gráficos. Quatro números já mostram se o estoque está saudável:</p>
+  <table>
+    <tr><th>Indicador</th><th>O que mostra</th><th>Sinal de alerta</th></tr>
+    <tr><td>Valor do estoque a custo</td><td>Quanto dinheiro está parado na loja</td><td>Cresce mês a mês sem o faturamento acompanhar</td></tr>
+    <tr><td>Itens sem venda há 90 dias</td><td>O que está encalhado</td><td>Lista longa e sempre com os mesmos produtos</td></tr>
+    <tr><td>Itens zerados</td><td>Rupturas que custam venda</td><td>Produtos de giro alto aparecendo com frequência</td></tr>
+    <tr><td>Diferença na contagem</td><td>Qualidade do controle e possíveis perdas</td><td>Diferença concentrada no mesmo setor ou no mesmo turno</td></tr>
+  </table>
+  <p>Com esses números em mãos, as decisões ficam claras: liquidar o encalhado para gerar caixa, reforçar o mínimo de quem vive zerado e olhar de perto o setor onde a contagem nunca bate.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Qual o primeiro passo para controlar o estoque de uma loja pequena?</summary><p>Arrumar o cadastro: cada produto com um código único, descrição padronizada, unidade, custo e preço. Sem cadastro limpo, nenhum controle de entrada e saída fica confiável.</p></details>
+  <details><summary>De quanto em quanto tempo devo contar o estoque?</summary><p>Em loja pequena, o ideal é contar um pedaço do estoque toda semana, começando pelos itens que mais vendem e pelos mais caros, e fazer uma contagem geral pelo menos uma vez por ano.</p></details>
+  <details><summary>Planilha serve para controlar estoque?</summary><p>Serve para começar, mas depende de alguém lançar cada venda à mão. Quando o caixa e o estoque estão no mesmo sistema, a baixa acontece na própria venda e o saldo fica certo sem retrabalho.</p></details>
+
+  <div class="cta">
+    <h2 style="margin-top:0">Estoque que se atualiza a cada venda</h2>
+    <p>O ERPPro é um sistema de gestão e PDV em nuvem para lojas, com o estoque ligado ao caixa: cada venda baixa o saldo na hora.</p>
+    <a href="https://erppro.com.br/">Conhecer o ERPPro, sistema de gestão para lojas</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de controle de estoque para loja pequena</footer>
+</body>
+</html>
