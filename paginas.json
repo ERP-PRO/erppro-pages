@@ -54,6 +54,15 @@
       "palavra_chave": "controle de estoque para loja pequena",
       "link_site": "https://erppro.com.br/",
       "publicado_em": "2026-12-01"
+    },
+    {
+      "slug": "inventario-rotativo",
+      "titulo": "Inventário rotativo: como contar o estoque sem fechar a loja",
+      "resumo": "Calendário de contagem pela curva ABC, contagem às cegas, vendas durante a contagem e como tratar as diferenças.",
+      "icone": "🔢",
+      "palavra_chave": "inventário rotativo",
+      "link_site": "https://erppro.com.br/blog/estoque-e-compras/inventario-de-estoque/",
+      "publicado_em": "2026-12-02"
     }
   ],
   "fora_do_pages_dev": [
