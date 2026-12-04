@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Como formar preço de venda: markup e margem na prática | ERPPro</title>
+<meta name="description" content="Guia de formação de preço de venda para lojas: custo real, diferença entre markup e margem, markup divisor com impostos, taxas e despesas, promoção sem prejuízo e revisão de preços.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/formacao-de-preco/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Como formar preço de venda: markup e margem na prática">
+<meta property="og:description" content="Do custo real ao preço na etiqueta: exemplos com números para calcular markup e margem sem vender no prejuízo.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Como formar preço de venda: markup e margem na prática",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-04",
+      "author": {
+        "@type": "Person",
+        "name": "Adriano Fernandes"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ERPPro",
+        "url": "https://erppro.com.br/"
+      },
+      "about": [
+        "formação de preço de venda",
+        "markup",
+        "margem de lucro",
+        "precificação no varejo"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Markup de 100% significa lucro de 100%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Markup de 100% significa vender pelo dobro do custo, o que dá uma margem bruta de 50% sobre o preço. E dessa margem ainda saem impostos, taxas e despesas da loja antes de sobrar lucro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Devo usar o mesmo markup para todos os produtos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não é obrigatório nem recomendado. Produtos de giro rápido e muito comparados pelo cliente costumam aceitar margem menor; itens de impulso, acessórios e produtos exclusivos aceitam margem maior. O importante é que a média da loja cubra as despesas e deixe lucro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "De quanto em quanto tempo devo revisar os preços?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sempre que entrar uma nota com custo novo e, no mínimo, uma vez por mês nos produtos que mais faturam. Despesas fixas e taxas também mudam, então vale refazer o cálculo do markup divisor algumas vezes por ano."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Preço e margem</span>
+    <h1>Como formar preço de venda: markup e margem na prática</h1>
+    <p>Muita loja vende bem, o caixa gira, e no fim do mês não sobra nada. Quase sempre o problema começa no preço: custo calculado pela metade, markup confundido com margem e taxa do cartão esquecida. Veja, com números, como sair do custo real e chegar a um preço que paga a conta e deixa lucro.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Comece pelo custo real, não pelo preço da nota</h2>
+  <p>O erro mais comum na formação de preço é olhar só o valor unitário do produto na nota do fornecedor. O custo real é tudo o que a loja gastou para ter aquela peça pronta para vender. Se uma parte fica de fora, o preço já nasce menor do que deveria.</p>
+  <table>
+    <tr><th>Componente</th><th>Exemplo por unidade</th></tr>
+    <tr><td>Valor do produto na nota</td><td>R$ 36,00</td></tr>
+    <tr><td>Frete rateado (frete da nota dividido pelas unidades)</td><td>R$ 2,50</td></tr>
+    <tr><td>Embalagem, sacola ou etiqueta</td><td>R$ 1,50</td></tr>
+    <tr><td><strong>Custo real</strong></td><td><strong>R$ 40,00</strong></td></tr>
+  </table>
+  <p>Impostos que vêm destacados na nota e não são recuperados pela loja também entram no custo. Como isso depende do regime tributário e do produto, confirme com o seu contador quais valores somar. A regra de ouro é: o custo de cada produto deve ser atualizado a cada nova compra, e não só no dia do cadastro.</p>
+  <div class="destaque"><strong>Dica:</strong> quando o fornecedor reajusta e o produto antigo ainda está na prateleira, forme o preço pelo custo novo. É ele que você vai pagar para repor a mercadoria.</div>
+
+  <h2>Markup e margem: a diferença que confunde todo mundo</h2>
+  <p>Os dois falam de lucro bruto, mas olham para lados diferentes. O <strong>markup</strong> é quanto você acrescenta <em>sobre o custo</em>. A <strong>margem</strong> é quanto do <em>preço de venda</em> sobra depois de tirar o custo. No exemplo, comprar por R$ 40 e vender por R$ 80 é um markup de 100%, mas uma margem de 50%.</p>
+  <table>
+    <tr><th>Markup sobre o custo</th><th>Preço (custo R$ 40)</th><th>Margem bruta sobre o preço</th></tr>
+    <tr><td>50%</td><td>R$ 60,00</td><td>33,3%</td></tr>
+    <tr><td>100%</td><td>R$ 80,00</td><td>50,0%</td></tr>
+    <tr><td>150%</td><td>R$ 100,00</td><td>60,0%</td></tr>
+    <tr><td>200%</td><td>R$ 120,00</td><td>66,7%</td></tr>
+  </table>
+  <p>A confusão aparece na hora do desconto. O lojista pensa "tenho 50% de margem, posso dar 50% de desconto", quando na verdade 50% de desconto sobre R$ 80 leva o preço para R$ 40, exatamente o custo, sem contar imposto e taxa. Ou o contrário: quer 40% de margem e aplica 40% de markup, vendendo a R$ 56, com margem real de apenas 28,6%.</p>
+  <p>Para chegar ao preço a partir da margem desejada, divida em vez de multiplicar: <strong>preço = custo ÷ (1 − margem)</strong>. Com custo de R$ 40 e margem de 40%, o preço é R$ 40 ÷ 0,60 = R$ 66,67.</p>
+
+  <h2>Markup divisor: impostos, taxas e despesas dentro do preço</h2>
+  <p>A margem bruta ainda não é lucro. De cada venda saem os impostos sobre o faturamento, a taxa da maquininha e uma fatia das despesas fixas da loja, como aluguel, salários, energia e sistema. O markup divisor coloca tudo isso na conta de uma vez.</p>
+  <ul class="passos">
+    <li><strong>Imposto sobre a venda.</strong> Use o percentual que o seu contador indicar para o seu regime. No exemplo, 6%.</li>
+    <li><strong>Taxa média das formas de pagamento.</strong> Considere o peso de crédito, débito, Pix e dinheiro nas suas vendas. No exemplo, 3%.</li>
+    <li><strong>Despesas fixas em percentual.</strong> Divida as despesas fixas do mês pelo faturamento médio. R$ 12.000 ÷ R$ 80.000 = 15%.</li>
+    <li><strong>Lucro desejado.</strong> O que deve sobrar de verdade. No exemplo, 10%.</li>
+    <li><strong>Some e calcule.</strong> 6% + 3% + 15% + 10% = 34%. Preço = R$ 40 ÷ (1 − 0,34) = R$ 40 ÷ 0,66 = <strong>R$ 60,61</strong>.</li>
+  </ul>
+  <p>Conferindo: de R$ 60,61, 34% são R$ 20,61, que somados ao custo de R$ 40 fecham o preço. Em vez de dividir, você pode multiplicar o custo pelo markup multiplicador, que é 1 ÷ 0,66 ≈ 1,515. Depois é só arredondar para um preço de vitrine, como R$ 59,90 ou R$ 60,90, lembrando que arredondar para baixo come parte do lucro.</p>
+  <p>Repare que nenhum percentual da soma pode ser estimado no chute. Se as despesas fixas forem 20% e não 15%, aquele lucro de 10% vira 5% sem ninguém perceber.</p>
+
+  <h2>Promoção e desconto sem vender no prejuízo</h2>
+  <p>Toda promoção precisa de um piso: o menor preço que ainda paga o custo e as despesas variáveis da venda. No exemplo, imposto e taxa somam 9%. O piso que só empata é R$ 40 ÷ 0,91 = R$ 43,96. Abaixo disso, cada unidade vendida tira dinheiro do caixa.</p>
+  <table>
+    <tr><th>Desconto sobre R$ 60,61</th><th>Preço</th><th>Situação</th></tr>
+    <tr><td>10%</td><td>R$ 54,55</td><td>Ainda paga custo, imposto e taxa; o lucro cai.</td></tr>
+    <tr><td>20%</td><td>R$ 48,49</td><td>Só serve para girar estoque parado.</td></tr>
+    <tr><td>30%</td><td>R$ 42,43</td><td>Abaixo do piso: prejuízo em cada venda.</td></tr>
+  </table>
+  <p>Defina também data de início e fim. Promoção sem prazo vira preço permanente, e o cliente se acostuma. Use os descontos maiores para produtos parados, que estão prendendo dinheiro, e não para os campeões de venda, que sairiam de qualquer forma.</p>
+
+  <h2>Uma rotina simples para manter os preços saudáveis</h2>
+  <p>Formar preço não é tarefa de uma vez só. Custos sobem, taxas mudam e o mix de produtos muda junto. Uma rotina curta evita que a margem escorra aos poucos:</p>
+  <ul class="passos">
+    <li><strong>A cada nota de entrada,</strong> atualize o custo e confira se o preço de venda ainda respeita o markup do produto.</li>
+    <li><strong>Toda semana,</strong> olhe os produtos que mais faturam e veja se algum está com margem abaixo do planejado.</li>
+    <li><strong>Todo mês,</strong> recalcule o percentual de despesas fixas sobre o faturamento e ajuste o markup divisor se mudou.</li>
+    <li><strong>Antes de cada promoção,</strong> confira o piso de cada item e defina o período.</li>
+    <li><strong>Depois de qualquer reajuste,</strong> troque as etiquetas no mesmo dia, para o preço da prateleira bater com o do caixa.</li>
+  </ul>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Markup de 100% significa lucro de 100%?</summary><p>Não. Markup de 100% significa vender pelo dobro do custo, o que dá uma margem bruta de 50% sobre o preço. E dessa margem ainda saem impostos, taxas e despesas da loja antes de sobrar lucro.</p></details>
+  <details><summary>Devo usar o mesmo markup para todos os produtos?</summary><p>Não é obrigatório nem recomendado. Produtos de giro rápido e muito comparados pelo cliente costumam aceitar margem menor; itens de impulso, acessórios e produtos exclusivos aceitam margem maior. O importante é que a média da loja cubra as despesas e deixe lucro.</p></details>
+  <details><summary>De quanto em quanto tempo devo revisar os preços?</summary><p>Sempre que entrar uma nota com custo novo e, no mínimo, uma vez por mês nos produtos que mais faturam. Despesas fixas e taxas também mudam, então vale refazer o cálculo do markup divisor algumas vezes por ano.</p></details>
+
+  <div class="cta">
+    <h3 style="margin-top:0;font-size:1.5rem;color:var(--azul-escuro)">Do XML do fornecedor ao preço na etiqueta</h3>
+    <p>No ERPPro, a entrada de nota pelo XML lança estoque e custo, o % de lucro no cadastro calcula o preço de venda, as listas de preço têm período, arredondamento e piso sobre o custo, e o Centro de Etiquetas imprime os preços novos.</p>
+    <a href="https://erppro.com.br/blog/precos-e-margem/precificacao/">Veja o passo a passo de precificação no ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de formação de preço de venda</footer>
+</body>
+</html>

@@ -72,6 +72,15 @@
       "palavra_chave": "etiqueta com código de barras",
       "link_site": "https://erppro.com.br/",
       "publicado_em": "2026-12-03"
+    },
+    {
+      "slug": "formacao-de-preco",
+      "titulo": "Como formar preço de venda: markup e margem na prática",
+      "resumo": "Custo real, diferença entre markup e margem, markup divisor com impostos e despesas, e promoção sem prejuízo.",
+      "icone": "💰",
+      "palavra_chave": "formação de preço de venda",
+      "link_site": "https://erppro.com.br/blog/precos-e-margem/precificacao/",
+      "publicado_em": "2026-12-04"
     }
   ],
   "fora_do_pages_dev": [
