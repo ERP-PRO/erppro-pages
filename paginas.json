@@ -81,6 +81,15 @@
       "palavra_chave": "formação de preço de venda",
       "link_site": "https://erppro.com.br/blog/precos-e-margem/precificacao/",
       "publicado_em": "2026-12-04"
+    },
+    {
+      "slug": "curva-abc",
+      "titulo": "Curva ABC de produtos: o que comprar e o que liquidar",
+      "resumo": "Como montar a curva, nunca deixar faltar os itens A, acompanhar os B e liquidar os C parados.",
+      "icone": "📊",
+      "palavra_chave": "curva ABC de produtos",
+      "link_site": "https://erppro.com.br/blog/estoque-e-compras/curva-abc/",
+      "publicado_em": "2026-12-05"
     }
   ],
   "fora_do_pages_dev": [
