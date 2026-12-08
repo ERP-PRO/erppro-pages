@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entrada de mercadoria pelo XML da nota do fornecedor: guia para lojas | ERPPro</title>
+<meta name="description" content="Como dar entrada de mercadoria pelo XML da NF-e do fornecedor: manifestação, vínculo de itens, conversão de unidade, custo com frete, conferência com o pedido e contas a pagar. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/entrada-de-mercadoria-xml/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Entrada de mercadoria pelo XML da nota do fornecedor: guia para lojas">
+<meta property="og:description" content="Pare de digitar nota de compra: manifestação, vínculo de itens, custo com frete, conferência com o pedido e contas a pagar a partir do XML.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Entrada de mercadoria pelo XML da nota do fornecedor: guia para lojas",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-08",
+      "author": {"@type": "Person", "name": "Adriano Fernandes"},
+      "publisher": {"@type": "Organization", "name": "ERPPro", "url": "https://erppro.com.br/"},
+      "about": ["entrada de mercadoria pelo XML", "entrada de nota fiscal", "manifestação do destinatário", "recebimento de mercadoria", "sistema para lojas"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "O que é dar entrada de mercadoria pelo XML?",
+         "acceptedAnswer": {"@type": "Answer", "text": "É usar o arquivo XML da NF-e emitida pelo fornecedor para lançar a compra no sistema. Produtos, quantidades, custo, impostos e duplicatas já vêm no arquivo, então ninguém precisa digitar a nota item por item."}},
+        {"@type": "Question", "name": "Preciso pedir o XML para o fornecedor toda vez?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Não necessariamente. Com certificado digital A1, o sistema pode consultar na SEFAZ as notas emitidas contra o CNPJ da loja, manifestar e baixar o XML completo. O XML recebido por e-mail ou WhatsApp também pode ser importado à mão."}},
+        {"@type": "Question", "name": "E se a nota vier diferente do que eu pedi?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Por isso a entrada deve ser conferida com o pedido de compra antes de virar estoque e conta a pagar. Diferença de quantidade, de preço ou item não pedido deve ser resolvida com o fornecedor antes de concluir a entrada."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .tabela{overflow-x:auto}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Compras e estoque</span>
+    <h1>Entrada de mercadoria pelo XML da nota do fornecedor: chega de digitar nota</h1>
+    <p>A mercadoria chegou, a nota está na caixa e alguém vai passar a tarde digitando item por item. Não precisa ser assim: o XML da nota já traz tudo. Veja como transformar esse arquivo em estoque, custo e conta a pagar, com conferência no meio do caminho.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Por que digitar nota de compra custa caro</h2>
+  <p>Toda NF-e que o fornecedor emite para a sua loja existe também como um arquivo <strong>XML</strong>. É nele que estão, de forma organizada, o fornecedor, cada produto com descrição, NCM, unidade e código de barras, as quantidades, os valores, os impostos e as duplicatas com vencimento. O DANFE que vem junto da caixa é só a versão impressa desse arquivo.</p>
+  <p>Quando a loja ignora o XML e digita a nota, três problemas aparecem quase sempre:</p>
+  <div class="grid">
+    <div class="card"><h3>⌨️ Erro de digitação</h3><p>Uma quantidade trocada ou um custo com vírgula no lugar errado bagunça o estoque e a margem por meses.</p></div>
+    <div class="card"><h3>🧩 Cadastro duplicado</h3><p>O mesmo produto ganha dois ou três cadastros com nomes diferentes, e o saldo nunca bate.</p></div>
+    <div class="card"><h3>⏳ Nota parada na gaveta</h3><p>Sem tempo para digitar, a mercadoria vai para a prateleira antes de entrar no sistema. O caixa vende o que "não existe".</p></div>
+  </div>
+  <p>Dar entrada pelo XML resolve os três de uma vez: o sistema lê o que o fornecedor já informou, e a equipe só confere e vincula.</p>
+
+  <h2>Como o XML chega até a loja</h2>
+  <p>Existem dois caminhos, e o ideal é ter os dois funcionando.</p>
+  <p><strong>1. Busca automática na SEFAZ.</strong> Com o certificado digital A1 da empresa instalado no sistema, é possível consultar as notas emitidas contra o CNPJ da loja. Para liberar o XML completo, a loja precisa fazer a <strong>manifestação do destinatário</strong>, que é dizer à SEFAZ o que sabe sobre aquela nota. São quatro eventos:</p>
+  <div class="tabela"><table>
+    <tr><th>Evento</th><th>Quando usar</th></tr>
+    <tr><td>Ciência da operação</td><td>A loja sabe que a nota existe, mas ainda não conferiu a mercadoria. Já libera o download do XML.</td></tr>
+    <tr><td>Confirmação da operação</td><td>A compra aconteceu e a mercadoria foi recebida.</td></tr>
+    <tr><td>Desconhecimento da operação</td><td>A loja não reconhece essa compra. Protege o CNPJ contra nota emitida indevidamente.</td></tr>
+    <tr><td>Operação não realizada</td><td>A compra foi combinada, mas não se concretizou (devolvida, recusada, cancelada no caminho).</td></tr>
+  </table></div>
+  <p><strong>2. XML enviado pelo fornecedor.</strong> Muitos fornecedores mandam o arquivo por e-mail ou WhatsApp. Ele pode ser importado manualmente e segue o mesmo processo de entrada. É o plano B para quando a nota ainda não apareceu na consulta.</p>
+  <div class="destaque"><strong>Atenção ao desconhecimento:</strong> olhar a lista de notas emitidas contra o seu CNPJ é também uma forma de segurança. Nota que ninguém da loja pediu precisa ser investigada e, se for o caso, recusada com o evento de desconhecimento.</div>
+
+  <h2>Passo a passo da entrada pelo XML</h2>
+  <ol class="passos">
+    <li><strong>Separe a nota da mercadoria física.</strong> Antes de abrir o sistema, confira volumes e caixas com o DANFE na hora da entrega. Caixa amassada ou faltando se anota no canhoto, na frente do entregador.</li>
+    <li><strong>Abra a nota pelo XML.</strong> Escolha a nota na lista baixada da SEFAZ ou importe o arquivo recebido. Fornecedor, itens, valores e duplicatas aparecem preenchidos.</li>
+    <li><strong>Vincule cada item ao produto da loja.</strong> O código do fornecedor quase nunca é o seu código. Na primeira compra você liga o item da nota ao produto do seu cadastro; nas próximas, o sistema já reconhece. Item realmente novo vira produto novo, aproveitando descrição, NCM, unidade e código de barras do XML.</li>
+    <li><strong>Acerte a conversão de unidade.</strong> O fornecedor vende caixa, a loja vende unidade. Configure uma vez por produto e fornecedor (por exemplo, 1 caixa = 12 unidades) e o estoque entra certo sempre.</li>
+    <li><strong>Confira com o pedido de compra.</strong> Se a compra nasceu de um pedido, compare item a item: quantidade, preço e item que veio sem ter sido pedido. Divergência se resolve agora, com o fornecedor, e não depois que a conta já foi paga.</li>
+    <li><strong>Revise custo e preço.</strong> O custo certo inclui o rateio de frete, seguro, despesas acessórias e descontos da nota. Com o custo novo, confira se o preço de venda ainda respeita a sua margem.</li>
+    <li><strong>Conclua a entrada.</strong> Ao concluir, a nota vira saldo em estoque, custo atualizado e títulos em contas a pagar com os vencimentos das duplicatas. Só então a mercadoria vai para a prateleira, já etiquetada.</li>
+  </ol>
+
+  <h2>Custo, preço e financeiro: o que muda depois da entrada</h2>
+  <p>A entrada da nota não é só "dar baixa na caixa". Ela alimenta três áreas da loja ao mesmo tempo, e por isso vale fazer com calma e no dia em que a mercadoria chega.</p>
+  <div class="tabela"><table>
+    <tr><th>Área</th><th>O que entra pelo XML</th><th>Erro comum quando se digita</th></tr>
+    <tr><td>Estoque</td><td>Quantidade por item, na unidade certa depois da conversão</td><td>Entrar 10 caixas como 10 unidades</td></tr>
+    <tr><td>Custo</td><td>Custo unitário com frete, seguro, despesas e descontos rateados</td><td>Ignorar o frete e achar que a margem é maior do que é</td></tr>
+    <tr><td>Preço</td><td>Preço de venda sugerido pela margem configurada</td><td>Manter o preço antigo depois de um aumento do fornecedor</td></tr>
+    <tr><td>Contas a pagar</td><td>Cada duplicata como título do fornecedor, com valor e vencimento</td><td>Boleto esquecido, pago com juros</td></tr>
+    <tr><td>Fiscal</td><td>CFOP, CST/CSOSN, base de cálculo e impostos, para o contador</td><td>Nota que o contador nunca recebeu</td></tr>
+  </table></div>
+  <p>Repare no item fiscal: quando toda compra entra pelo XML, os arquivos ficam guardados no sistema e o contador trabalha com os dados que o fornecedor realmente enviou, sem pedir nota por nota no fim do mês.</p>
+
+  <h2>Rotina simples para o recebimento não travar</h2>
+  <p>A tecnologia ajuda, mas o que mantém o estoque confiável é rotina. Um modelo que funciona bem em loja pequena e média:</p>
+  <ul>
+    <li><strong>Uma pessoa responsável pelo recebimento</strong> em cada turno, que confere volumes e assina o canhoto.</li>
+    <li><strong>Mercadoria sem entrada não vai para a área de venda.</strong> Separe um canto do estoque para "aguardando entrada".</li>
+    <li><strong>Entrada no mesmo dia da chegada.</strong> Nota acumulada vira digitação apressada, e é aí que os erros voltam.</li>
+    <li><strong>Revisão semanal das notas emitidas contra o CNPJ.</strong> Toda nota da lista precisa ter um destino: entrada feita, mercadoria a caminho ou desconhecimento.</li>
+    <li><strong>Padrão de cadastro.</strong> Quando um item novo entra pelo XML, ajuste a descrição para o padrão da loja (tipo, marca, modelo, tamanho) antes de concluir.</li>
+  </ul>
+  <p>Com essa rotina, o estoque do sistema passa a refletir o que está na prateleira, a margem é calculada sobre o custo real e o financeiro sabe exatamente o que vence na semana.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>O que é dar entrada de mercadoria pelo XML?</summary><p>É usar o arquivo XML da NF-e emitida pelo fornecedor para lançar a compra no sistema. Produtos, quantidades, custo, impostos e duplicatas já vêm no arquivo, então ninguém precisa digitar a nota item por item.</p></details>
+  <details><summary>Preciso pedir o XML para o fornecedor toda vez?</summary><p>Não necessariamente. Com certificado digital A1, o sistema pode consultar na SEFAZ as notas emitidas contra o CNPJ da loja, manifestar e baixar o XML completo. O XML recebido por e-mail ou WhatsApp também pode ser importado à mão.</p></details>
+  <details><summary>E se a nota vier diferente do que eu pedi?</summary><p>Por isso a entrada deve ser conferida com o pedido de compra antes de virar estoque e conta a pagar. Diferença de quantidade, de preço ou item não pedido deve ser resolvida com o fornecedor antes de concluir a entrada.</p></details>
+
+  <div class="cta">
+    <h3 style="margin-top:0;font-size:1.5rem;color:var(--azul-escuro)">Nota de compra que vira estoque sozinha</h3>
+    <p>No ERPPro, o módulo Compras e DF-e está incluído em todos os planos: com o certificado A1, o sistema manifesta as notas emitidas contra o seu CNPJ, baixa o XML, sugere o vínculo dos itens, rateia frete e despesas no custo, sugere o preço pela margem, confere com o pedido de compra e lança as duplicatas em contas a pagar. Os XMLs ficam guardados e o contador acessa pelo Portal do Contador.</p>
+    <a href="https://erppro.com.br/entrada-de-nota-fiscal-automatica/">Veja a entrada de nota fiscal automática do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de entrada de mercadoria pelo XML</footer>
+</body>
+</html>

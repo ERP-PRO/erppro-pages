@@ -108,6 +108,15 @@
       "palavra_chave": "Reforma Tributária IBS e CBS",
       "link_site": "https://erppro.com.br/reforma-tributaria/",
       "publicado_em": "2026-12-07"
+    },
+    {
+      "slug": "entrada-de-mercadoria-xml",
+      "titulo": "Entrada de mercadoria pelo XML da nota do fornecedor: chega de digitar nota",
+      "resumo": "Manifestação na SEFAZ, vínculo de itens, conversão de unidade, custo com frete, conferência com o pedido e contas a pagar.",
+      "icone": "📥",
+      "palavra_chave": "entrada de mercadoria pelo XML",
+      "link_site": "https://erppro.com.br/entrada-de-nota-fiscal-automatica/",
+      "publicado_em": "2026-12-08"
     }
   ],
   "fora_do_pages_dev": [
