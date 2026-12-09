@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contas a pagar e a receber: como organizar o financeiro da loja | ERPPro</title>
+<meta name="description" content="Guia prático de contas a pagar e a receber para lojas: lançamento com vencimento e categoria, rotina diária e semanal, baixa, previsão de caixa e os erros que mais custam caro. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/contas-a-pagar-e-receber/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Contas a pagar e a receber: como organizar o financeiro da loja">
+<meta property="og:description" content="Vencimento, categoria, baixa no dia e previsão de caixa: a rotina que tira o financeiro da loja da gaveta e da planilha.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Contas a pagar e a receber: como organizar o financeiro da loja",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-09",
+      "author": {"@type": "Person", "name": "Adriano Fernandes"},
+      "publisher": {"@type": "Organization", "name": "ERPPro", "url": "https://erppro.com.br/"},
+      "about": ["contas a pagar e a receber", "gestão financeira de loja", "fluxo de caixa", "controle financeiro", "sistema para lojas"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Qual a diferença entre contas a pagar e contas a receber?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Contas a pagar são os compromissos da loja com terceiros: fornecedores, aluguel, salários, impostos, tarifas. Contas a receber são os valores que clientes e operadoras ainda vão pagar à loja: parcelas do crediário, boletos, vendas no cartão a crédito. Juntas, elas mostram como o caixa vai ficar nos próximos dias."}},
+        {"@type": "Question", "name": "Com que frequência devo atualizar o financeiro da loja?",
+         "acceptedAnswer": {"@type": "Answer", "text": "A baixa de pagamentos e recebimentos deve ser feita todo dia, no mesmo dia em que o dinheiro entrou ou saiu. Uma vez por semana, vale olhar os vencimentos dos próximos 30 dias e os títulos atrasados. Uma vez por mês, compare o resultado por categoria."}},
+        {"@type": "Question", "name": "Planilha serve para controlar contas a pagar e a receber?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Serve no começo, com poucas contas. O problema aparece quando a loja precisa digitar a mesma venda ou a mesma nota duas vezes, quando só uma pessoa entende a planilha ou quando o saldo nunca bate com o banco. Nesse ponto, um sistema que liga caixa, compras e financeiro reduz erro e retrabalho."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .tabela{overflow-x:auto}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Financeiro</span>
+    <h1>Contas a pagar e a receber: organizando o financeiro da loja</h1>
+    <p>Boleto que vence sem ninguém ver, cliente que atrasa e some, saldo do banco que nunca bate com o caderno. Quase sempre o problema não é falta de dinheiro, é falta de rotina. Veja como montar contas a pagar e a receber que mostram a verdade sobre o caixa da loja.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Por que o financeiro da loja sai do controle</h2>
+  <p>Na maioria das lojas pequenas, o financeiro mora em três lugares ao mesmo tempo: uma pasta de boletos, o aplicativo do banco e a cabeça do dono. Funciona enquanto o movimento é pequeno. Quando a loja cresce um pouco, começam os sintomas:</p>
+  <div class="grid">
+    <div class="card"><h3>📅 Conta esquecida</h3><p>O boleto do fornecedor ficou embaixo da nota e foi pago com juros e multa. Pior: às vezes nem foi pago.</p></div>
+    <div class="card"><h3>🕳️ Dinheiro que "sumiu"</h3><p>A loja vendeu bem no mês, mas o saldo não aparece. Parte foi a prazo, parte está na operadora, parte foi para despesas que ninguém anotou.</p></div>
+    <div class="card"><h3>🤷 Quem deve o quê?</h3><p>Ninguém sabe dizer, em menos de cinco minutos, quanto os clientes devem e quanto já venceu.</p></div>
+  </div>
+  <p>Contas a pagar e a receber bem organizadas resolvem isso porque fazem uma pergunta simples virar resposta imediata: <strong>quanto vai entrar e quanto vai sair nos próximos dias?</strong></p>
+
+  <h2>O que entra em cada lado</h2>
+  <p>Antes da rotina, é preciso combinar o que é lançado onde. Tudo o que envolve dinheiro com data futura precisa estar em um dos dois lados, sem exceção.</p>
+  <div class="tabela"><table>
+    <tr><th>Contas a pagar</th><th>Contas a receber</th></tr>
+    <tr><td>Duplicatas de fornecedores (compras de mercadoria)</td><td>Parcelas do crediário próprio e carnês</td></tr>
+    <tr><td>Aluguel, condomínio, energia, água, internet</td><td>Boletos emitidos para clientes</td></tr>
+    <tr><td>Salários, comissões, pró-labore e encargos</td><td>Vendas no cartão de crédito que a operadora ainda vai repassar</td></tr>
+    <tr><td>Impostos e honorários do contador</td><td>Cheques pré-datados, se a loja ainda aceita</td></tr>
+    <tr><td>Parcelas de equipamentos, empréstimos e tarifas</td><td>Vendas a prazo para empresas (faturadas)</td></tr>
+  </table></div>
+  <p>Todo lançamento precisa de quatro informações: <strong>quem</strong> (fornecedor ou cliente), <strong>quanto</strong>, <strong>quando vence</strong> e <strong>categoria</strong>. A categoria (mercadoria, aluguel, pessoal, impostos, marketing e assim por diante) é o que depois permite saber para onde o dinheiro está indo. Sem ela, o relatório só mostra um número grande no fim do mês.</p>
+  <div class="destaque"><strong>Dica:</strong> comece com poucas categorias, umas dez no máximo. Categoria demais vira "outros" na pressa, e "outros" não ensina nada.</div>
+
+  <h2>A rotina diária, semanal e mensal</h2>
+  <p>Financeiro organizado é menos sobre ferramenta e mais sobre hábito. Uma rotina que cabe na agenda de quem toca a loja:</p>
+  <ol class="passos">
+    <li><strong>Todo dia, lance o que chegou.</strong> Boleto novo, nota de compra, conta de consumo: entrou na loja, entra no sistema com vencimento e categoria. Nada de "depois eu lanço".</li>
+    <li><strong>Todo dia, dê baixa no que foi pago e recebido.</strong> Pagou um boleto? Baixa. Cliente pagou a parcela? Baixa no mesmo dia. Quem deixa para o fim do mês perde a referência e começa a duvidar do próprio relatório.</li>
+    <li><strong>Todo dia, feche o caixa da loja.</strong> As vendas do PDV alimentam o financeiro. Caixa fechado com diferença vira um furo que nenhum relatório explica depois.</li>
+    <li><strong>Toda semana, olhe os próximos 30 dias.</strong> Liste o que vence e o que deve entrar. Se a semana que vem tem mais saída que entrada, você descobre agora, com tempo para negociar um prazo ou segurar uma compra.</li>
+    <li><strong>Toda semana, ataque os atrasados.</strong> Separe os clientes com parcela vencida por faixa de atraso e cobre primeiro os mais recentes, que são os mais fáceis de recuperar.</li>
+    <li><strong>Todo mês, compare as categorias.</strong> Veja o resultado do mês por categoria de despesa. Energia subiu? Comissão passou do ponto? É aqui que aparecem os vazamentos.</li>
+  </ol>
+
+  <h2>Contas a receber: vender a prazo sem perder o controle</h2>
+  <p>O lado do receber é onde a loja mais perde dinheiro sem perceber. Venda a prazo é ótima para girar estoque, desde que três cuidados façam parte do processo:</p>
+  <ul>
+    <li><strong>Cada parcela é um título.</strong> Uma venda em quatro vezes no crediário gera quatro contas a receber, cada uma com o seu vencimento. Só assim dá para saber quanto vence em cada semana.</li>
+    <li><strong>Lembre antes de cobrar.</strong> Um aviso amigável alguns dias antes do vencimento evita boa parte dos atrasos. A cobrança de quem já atrasou deve seguir uma régua com mensagens e prazos definidos, sempre no mesmo tom.</li>
+    <li><strong>Boleto pago precisa baixar sozinho.</strong> Quem emite boleto e confere pagamento por pagamento no extrato perde horas por semana. Com retorno bancário, o arquivo do banco informa o que foi pago e as baixas acontecem de uma vez.</li>
+  </ul>
+  <p>Não esqueça também das vendas no cartão de crédito: o dinheiro só chega quando a operadora repassa. Tratar esse valor como dinheiro no caixa é um dos erros que mais fazem a loja "quebrar com lucro".</p>
+
+  <h2>Do contas a pagar e receber ao fluxo de caixa</h2>
+  <p>Com tudo lançado e baixado em dia, a loja ganha de presente as duas visões que mais ajudam o dono a decidir:</p>
+  <div class="tabela"><table>
+    <tr><th>Relatório</th><th>Pergunta que responde</th><th>Para que serve</th></tr>
+    <tr><td>Fluxo de caixa</td><td>Quanto dinheiro vou ter em cada dia das próximas semanas?</td><td>Programar pagamentos, decidir se dá para fazer aquela compra grande, evitar cheque especial</td></tr>
+    <tr><td>DRE</td><td>A loja teve lucro no período?</td><td>Comparar venda, custo da mercadoria e despesas e entender se o negócio se paga</td></tr>
+    <tr><td>Contas atrasadas</td><td>Quem está me devendo e há quanto tempo?</td><td>Priorizar a cobrança e rever o limite dos clientes que atrasam sempre</td></tr>
+  </table></div>
+  <p>Lembre que faturamento, lucro e caixa são coisas diferentes. A loja pode vender muito, ter lucro no DRE e mesmo assim ficar sem dinheiro na semana em que vencem as duplicatas da coleção nova, porque as vendas foram parceladas. É justamente o fluxo de caixa, alimentado pelas contas a pagar e a receber, que mostra esse aperto com antecedência.</p>
+  <p>Por fim, um ponto que poupa muito retrabalho: quanto menos digitação, menos erro. Quando a nota do fornecedor entra pelo XML, as duplicatas já viram contas a pagar com os vencimentos certos. Quando a venda do caixa cai direto no financeiro, ninguém precisa redigitar. Para regime tributário e impostos, confirme sempre com o seu contador.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Qual a diferença entre contas a pagar e contas a receber?</summary><p>Contas a pagar são os compromissos da loja com terceiros: fornecedores, aluguel, salários, impostos, tarifas. Contas a receber são os valores que clientes e operadoras ainda vão pagar à loja: parcelas do crediário, boletos, vendas no cartão a crédito. Juntas, elas mostram como o caixa vai ficar nos próximos dias.</p></details>
+  <details><summary>Com que frequência devo atualizar o financeiro da loja?</summary><p>A baixa de pagamentos e recebimentos deve ser feita todo dia, no mesmo dia em que o dinheiro entrou ou saiu. Uma vez por semana, vale olhar os vencimentos dos próximos 30 dias e os títulos atrasados. Uma vez por mês, compare o resultado por categoria.</p></details>
+  <details><summary>Planilha serve para controlar contas a pagar e a receber?</summary><p>Serve no começo, com poucas contas. O problema aparece quando a loja precisa digitar a mesma venda ou a mesma nota duas vezes, quando só uma pessoa entende a planilha ou quando o saldo nunca bate com o banco. Nesse ponto, um sistema que liga caixa, compras e financeiro reduz erro e retrabalho.</p></details>
+
+  <div class="cta">
+    <h3 style="margin-top:0;font-size:1.5rem;color:var(--azul-escuro)">Caixa, compras e financeiro no mesmo lugar</h3>
+    <p>No ERPPro, contas a pagar e a receber têm vencimento e categoria, e o relatório separa sozinho. A entrada da nota do fornecedor por XML gera as contas a pagar, o caixa da loja faz parte do mesmo sistema, e você acompanha fluxo de caixa, DRE, boleto com retorno bancário e cobrança automática com régua por WhatsApp. No celular, o Painel do Dono mostra as vendas do dia e os alertas.</p>
+    <a href="https://erppro.com.br/sistema-de-gestao-financeira/">Conheça o sistema de gestão financeira do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de contas a pagar e a receber</footer>
+</body>
+</html>

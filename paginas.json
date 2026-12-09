@@ -117,6 +117,15 @@
       "palavra_chave": "entrada de mercadoria pelo XML",
       "link_site": "https://erppro.com.br/entrada-de-nota-fiscal-automatica/",
       "publicado_em": "2026-12-08"
+    },
+    {
+      "slug": "contas-a-pagar-e-receber",
+      "titulo": "Contas a pagar e a receber: como organizar o financeiro da loja",
+      "resumo": "Vencimento e categoria em cada conta, baixa no mesmo dia, olhar semanal dos próximos 30 dias e o caminho até o fluxo de caixa.",
+      "icone": "💵",
+      "palavra_chave": "contas a pagar e a receber",
+      "link_site": "https://erppro.com.br/sistema-de-gestao-financeira/",
+      "publicado_em": "2026-12-09"
     }
   ],
   "fora_do_pages_dev": [
