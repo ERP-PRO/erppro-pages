@@ -126,6 +126,15 @@
       "palavra_chave": "contas a pagar e a receber",
       "link_site": "https://erppro.com.br/sistema-de-gestao-financeira/",
       "publicado_em": "2026-12-09"
+    },
+    {
+      "slug": "gestao-loja-de-autopecas",
+      "titulo": "Gestão de loja de autopeças: estoque, aplicação e balcão",
+      "resumo": "Cadastro por aplicação e referência cruzada, nota do distribuidor pelo XML, preço de oficina e de balcão e estoque que bate.",
+      "icone": "🔧",
+      "palavra_chave": "gestão de loja de autopeças",
+      "link_site": "https://erppro.com.br/sistema-para-autopecas/",
+      "publicado_em": "2026-12-10"
     }
   ],
   "fora_do_pages_dev": [

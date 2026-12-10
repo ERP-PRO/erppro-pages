@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestão de loja de autopeças: estoque, aplicação e balcão | ERPPro</title>
+<meta name="description" content="Guia prático de gestão de loja de autopeças: cadastro por aplicação e referência cruzada, entrada da nota do distribuidor, preço de oficina e de balcão, trocas e estoque que bate. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/gestao-loja-de-autopecas/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gestão de loja de autopeças: estoque, aplicação e balcão">
+<meta property="og:description" content="Do carro do cliente até a peça certa: cadastro, estoque, preços e balcão de uma autopeças organizada.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Gestão de loja de autopeças: estoque, aplicação e balcão",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-10",
+      "author": {
+        "@type": "Person",
+        "name": "Adriano Fernandes"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ERPPro",
+        "url": "https://erppro.com.br/"
+      },
+      "about": [
+        "gestão de loja de autopeças",
+        "sistema para autopeças",
+        "aplicação de peças",
+        "referência cruzada",
+        "estoque de autopeças"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como cadastrar a aplicação das peças sem parar a loja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comece pelas peças que mais saem no balcão e pelas que mais voltam como troca. Toda vez que uma peça for vendida ou chegar na nota do distribuidor, aproveite para completar a aplicação (marca, modelo, ano e motor) e os códigos equivalentes. Em poucas semanas, o que mais importa já está cadastrado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vale a pena ter preço diferente para oficina e para consumidor final?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na maioria das autopeças, sim. A oficina compra volume e com frequência, e espera uma condição melhor; o consumidor no balcão compra pouco e paga a tabela de varejo. Ter duas listas de preço no sistema evita desconto improvisado no balcão e protege a margem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que fazer com peça parada há muito tempo no estoque?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use o relatório de giro para listar os itens sem venda há meses. Avalie se a peça ainda tem aplicação em carros que rodam na sua região: se tiver, deixe em quantidade mínima; se não tiver, negocie devolução com o distribuidor ou faça uma ação de queima para oficinas parceiras. E não volte a comprar sem olhar o giro."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .tabela{overflow-x:auto}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Segmentos</span>
+    <h1>Gestão de loja de autopeças: estoque, aplicação e balcão</h1>
+    <p>Milhares de itens quase iguais, cliente que chega sabendo o carro e não o código, oficina que compra a prazo e nota de distribuidor com centenas de linhas. Autopeças não é varejo comum. Veja como organizar a loja para o balcão atender rápido e o estoque bater no fim do dia.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Por que a autopeças é diferente de outras lojas</h2>
+  <p>Uma loja de roupas trabalha com algumas centenas de modelos bem diferentes entre si. Uma autopeças é o oposto: dezenas de milhares de itens, muitos parecidos, cada um com dois ou três nomes, vendidos para dois públicos que pagam preços diferentes. Quem tenta tocar esse negócio com caderno, planilha ou com a memória do balconista mais antigo sente os sintomas logo:</p>
+  <div class="grid">
+    <div class="card"><h3>🔍 "Não tenho" que era "não achei"</h3><p>A peça estava na prateleira, mas ninguém encontrou pelo nome que o cliente usou. A venda foi para o concorrente da esquina.</p></div>
+    <div class="card"><h3>🔁 Troca por peça errada</h3><p>A peça não servia no carro e voltou no dia seguinte. Além da peça, a loja perde frete, tempo e a confiança do cliente.</p></div>
+    <div class="card"><h3>📦 Prateleira cheia de peça parada</h3><p>Itens comprados há anos, para carros que quase não rodam mais, ocupando espaço e prendendo dinheiro.</p></div>
+  </div>
+  <p>Todos esses problemas têm a mesma raiz: informação espalhada. A boa gestão de uma autopeças junta em um só lugar o cadastro, o estoque, a venda e o financeiro.</p>
+
+  <h2>Cadastro por aplicação e referência cruzada</h2>
+  <p>O cliente não entra na loja pedindo um código de dez dígitos. Ele diz o carro, o ano, o motor e o que está acontecendo. Por isso, o coração de uma autopeças organizada é um cadastro que leva o balconista <strong>do carro até a peça</strong>.</p>
+  <ul>
+    <li><strong>Aplicação por veículo:</strong> registre em quais veículos cada peça serve (marca, modelo, ano e motor). O atendimento parte do carro do cliente, sem depender de catálogo de papel.</li>
+    <li><strong>Referência cruzada:</strong> a mesma peça costuma ter o código do fabricante, o código original da montadora e os códigos das similares. Cadastre todos no mesmo item, para que a busca por qualquer um deles chegue ao produto certo.</li>
+    <li><strong>Equivalências:</strong> com original, similar e paralela ligadas entre si, o balconista oferece a alternativa quando a original está em falta ou fora do orçamento do cliente, em vez de perder a venda.</li>
+    <li><strong>Unidade de medida certa:</strong> peça, jogo, par ou metro definidos no cadastro evitam vender um par como unidade e bagunçar o saldo.</li>
+  </ul>
+  <div class="destaque"><strong>Dica:</strong> não tente cadastrar tudo de uma vez. Comece pelas peças de maior saída e pelas que mais voltam como troca. O conhecimento que hoje mora na cabeça de duas ou três pessoas passa a ficar na loja, e quem entrou na semana passada já consegue atender sozinho.</div>
+
+  <h2>Entrada da nota do distribuidor sem digitação</h2>
+  <p>É aqui que muita autopeças perde dinheiro em silêncio. Uma nota de 200 ou 300 itens digitada à mão leva horas e quase sempre sai com erro. E o erro não fica só na nota: vira estoque errado, custo errado e margem errada em cada venda daquela peça pelos meses seguintes.</p>
+  <ol class="passos">
+    <li><strong>Use o XML da nota.</strong> O arquivo emitido pelo distribuidor contra o CNPJ da loja traz descrição, quantidade, unidade, custo e dados fiscais de cada item.</li>
+    <li><strong>Confira o vínculo com o cadastro.</strong> Item que já existe soma no saldo; item novo vira produto. Aproveite esse momento para completar a aplicação e os códigos equivalentes.</li>
+    <li><strong>Revise o NCM.</strong> É onde o erro fiscal costuma nascer. Na dúvida sobre tributação, confirme com o seu contador.</li>
+    <li><strong>Atualize custo e preço.</strong> Com o custo novo registrado, recalcule o preço de venda antes de a peça ir para a prateleira.</li>
+    <li><strong>Gere a conta a pagar.</strong> As duplicatas da nota entram no financeiro com valor e vencimento certos, sem lançamento de memória.</li>
+    <li><strong>Etiquete antes de guardar.</strong> Peça com código de barras é peça que o balconista bipa em vez de procurar.</li>
+  </ol>
+
+  <h2>Preço de oficina, preço de balcão e venda a prazo</h2>
+  <p>A autopeças vive de dois públicos com margens diferentes. Tratar os dois do mesmo jeito é deixar dinheiro na mesa ou perder o cliente que compra volume.</p>
+  <div class="tabela"><table>
+    <tr><th>Situação</th><th>Como organizar</th></tr>
+    <tr><td>Oficina parceira</td><td>Lista de preço própria, compra durante o mês e paga depois. Cada venda vira conta a receber com vencimento, e o vencido aparece sozinho.</td></tr>
+    <tr><td>Consumidor no balcão</td><td>Tabela de varejo, pagamento na hora e nota fiscal no caixa.</td></tr>
+    <tr><td>Cliente que pede preço e some</td><td>Orçamento registrado, que vira venda quando ele voltar, sem refazer a pesquisa.</td></tr>
+    <tr><td>Peça separada esperando o cliente</td><td>Pré-venda ou reserva, para a peça não ser vendida para outro no meio do caminho.</td></tr>
+    <tr><td>Peça que vai para a oficina testar</td><td>Consignado: a peça continua sendo da loja e continua controlada até voltar ou ser faturada.</td></tr>
+  </table></div>
+  <p>Para a venda a prazo não virar dor de cabeça, combine limite por cliente e avise antes do vencimento. Uma mensagem amigável pelo WhatsApp alguns dias antes evita boa parte dos atrasos e mantém a conversa leve. Outro ponto que costuma gerar atrito: comissão. Como a margem muda entre à vista, a prazo, cartão e atacado, faz sentido que o percentual do vendedor também mude.</p>
+
+  <h2>Balcão sem troca errada e estoque que bate</h2>
+  <p>Mesmo com bom cadastro, algumas peças vão voltar. O importante é que a troca não vire um furo no estoque nem no caixa.</p>
+  <ul>
+    <li><strong>Confira a aplicação antes de faturar.</strong> Um minuto olhando o veículo do cliente no cadastro evita a maior parte das devoluções.</li>
+    <li><strong>Troca em um único movimento.</strong> Quando a peça volta, o estoque corrige e o financeiro acerta juntos, com registro de quem autorizou.</li>
+    <li><strong>Separe os locais.</strong> Balcão, depósito e mezanino como locais distintos, com transferência controlada, evitam o clássico "o sistema diz que tem, mas ninguém acha".</li>
+    <li><strong>Conte um pouco por vez.</strong> Em vez de fechar a loja para o inventário, conte algumas famílias de peças por semana e registre os ajustes com quem, quando e por quê.</li>
+    <li><strong>Olhe o giro todo mês.</strong> O relatório de giro por item mostra a peça parada há dois anos. Ela é dinheiro preso que pode virar promoção para oficinas ou devolução ao distribuidor.</li>
+    <li><strong>Compre pelo movimento, não pela memória.</strong> Saldo negativo e reposição sugerida pelas vendas mostram o que realmente precisa entrar no próximo pedido.</li>
+  </ul>
+  <p>E quando a peça sai para entrega em uma oficina ou em outra cidade, lembre que o transporte também precisa de documento fiscal. Organizar isso desde o começo evita problema na estrada e no fiscal.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Como cadastrar a aplicação das peças sem parar a loja?</summary><p>Comece pelas peças que mais saem no balcão e pelas que mais voltam como troca. Toda vez que uma peça for vendida ou chegar na nota do distribuidor, aproveite para completar a aplicação (marca, modelo, ano e motor) e os códigos equivalentes. Em poucas semanas, o que mais importa já está cadastrado.</p></details>
+  <details><summary>Vale a pena ter preço diferente para oficina e para consumidor final?</summary><p>Na maioria das autopeças, sim. A oficina compra volume e com frequência, e espera uma condição melhor; o consumidor no balcão compra pouco e paga a tabela de varejo. Ter duas listas de preço no sistema evita desconto improvisado no balcão e protege a margem.</p></details>
+  <details><summary>O que fazer com peça parada há muito tempo no estoque?</summary><p>Use o relatório de giro para listar os itens sem venda há meses. Avalie se a peça ainda tem aplicação em carros que rodam na sua região: se tiver, deixe em quantidade mínima; se não tiver, negocie devolução com o distribuidor ou faça uma ação de queima para oficinas parceiras. E não volte a comprar sem olhar o giro.</p></details>
+
+  <div class="cta">
+    <h3 style="margin-top:0;font-size:1.5rem;color:var(--azul-escuro)">Do carro do cliente até a peça, num sistema só</h3>
+    <p>No ERPPro, o cadastro guarda aplicação e referência cruzada, a nota do distribuidor entra pelo XML e vira estoque, custo e conta a pagar, e a mesma peça pode ter preço de oficina e de balcão. O PDV2 emite NF-e e NFC-e no balcão, e o sistema também emite CT-e OS e MDF-e para a entrega, além de etiqueta com código de barras, depósitos separados e relatório de giro por item.</p>
+    <a href="https://erppro.com.br/sistema-para-autopecas/">Conheça o sistema para autopeças do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de gestão de loja de autopeças</footer>
+</body>
+</html>
