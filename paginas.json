@@ -135,6 +135,15 @@
       "palavra_chave": "gestão de loja de autopeças",
       "link_site": "https://erppro.com.br/sistema-para-autopecas/",
       "publicado_em": "2026-12-10"
+    },
+    {
+      "slug": "gestao-papelaria-volta-as-aulas",
+      "titulo": "Gestão de papelaria na volta às aulas: estoque, listas e caixa",
+      "resumo": "Compra pelo histórico da última temporada, cadastro com código de barras, lista escolar sem fila e o que fazer com a sobra.",
+      "icone": "✏️",
+      "palavra_chave": "sistema para papelaria",
+      "link_site": "https://erppro.com.br/sistema-para-papelarias-e-material-escolar/",
+      "publicado_em": "2026-12-11"
     }
   ],
   "fora_do_pages_dev": [
