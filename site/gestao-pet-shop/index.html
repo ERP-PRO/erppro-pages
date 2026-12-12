@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestão de pet shop: produtos, serviços e cliente que volta | ERPPro</title>
+<meta name="description" content="Guia prático de gestão de pet shop: estoque de ração e acessórios, banho e tosa com nota de serviço, ficha do cliente e do pet, recompra no tempo certo e caixa organizado. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/gestao-pet-shop/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gestão de pet shop: produtos, serviços e cliente que volta">
+<meta property="og:description" content="Como organizar o pet shop que vende produto e serviço: estoque que não falta, banho e tosa bem registrados e cliente que volta todo mês.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Gestão de pet shop: produtos, serviços e cliente que volta",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-12",
+      "author": {
+        "@type": "Person",
+        "name": "Adriano Fernandes"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ERPPro",
+        "url": "https://erppro.com.br/"
+      },
+      "about": [
+        "gestão de pet shop",
+        "sistema para pet shop",
+        "banho e tosa",
+        "estoque de ração",
+        "recorrência de clientes"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Pet shop precisa emitir nota diferente para produto e para banho e tosa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em geral, sim. A venda de ração e acessórios é mercadoria e sai com NFC-e ou NF-e. O banho e a tosa são serviços e costumam pedir nota fiscal de serviço, a NFS-e, conforme as regras do município. Confirme com o seu contador como a sua loja deve tratar cada caso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como saber a hora certa de lembrar o cliente de comprar ração de novo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Olhe o histórico de compras de cada cliente. Se ele leva o mesmo saco de ração a cada quatro semanas, mande uma mensagem alguns dias antes desse prazo. O intervalo vem dos próprios dados da venda, não de palpite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o erro de estoque mais comum em pet shop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cadastrar a mesma ração várias vezes, uma para cada tamanho de embalagem, sem padrão de nome. O saldo se espalha, a reposição falha e o item mais vendido acaba sem aviso. Um cadastro por embalagem, com nome padronizado, código de barras e estoque mínimo, resolve a maior parte do problema."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .tabela{overflow-x:auto}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Segmentos</span>
+    <h1>Gestão de pet shop: produtos, serviços e cliente que volta</h1>
+    <p>Pet shop é um negócio duplo: de um lado, a loja que vende ração, petiscos, areia e acessórios; do outro, o banho e tosa que ocupa a equipe o dia inteiro. E quase todo cliente volta, porque o pet come todo dia. Veja como organizar estoque, serviços e relacionamento para transformar essa volta em faturamento previsível.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>O que torna a gestão de pet shop diferente</h2>
+  <p>Uma loja comum vende e espera o cliente aparecer de novo. No pet shop, a próxima compra já está marcada no calendário do bicho: a ração acaba em algumas semanas, o tapete higiênico some rápido e o pelo cresce de novo. Isso é uma vantagem enorme, mas só para quem se organiza. Sem controle, três problemas aparecem sempre:</p>
+  <div class="grid">
+    <div class="card"><h3>🦴 A ração do cliente fiel acabou</h3><p>Ele vem buscar a de sempre, não encontra e compra no concorrente da esquina. Às vezes não volta mais.</p></div>
+    <div class="card"><h3>✂️ Serviço que não aparece no caixa</h3><p>O banho foi feito, mas o adicional de hidratação ou o corte de unha não foi cobrado nem registrado.</p></div>
+    <div class="card"><h3>📆 Recompra deixada ao acaso</h3><p>A loja sabe que o cliente volta, mas não sabe quando, e perde a chance de lembrar antes que ele vá a outro lugar.</p></div>
+  </div>
+  <p>Os três se resolvem com a mesma receita: cadastro bem feito, toda venda e todo serviço registrados e uso do histórico do cliente para agir antes.</p>
+
+  <h2>Estoque de ração e acessórios: o que não pode faltar</h2>
+  <p>No pet shop, poucos itens fazem a maior parte do faturamento, e quase sempre são rações. Eles são pesados, ocupam espaço e prendem dinheiro, então a compra precisa ser certeira.</p>
+  <ol class="passos">
+    <li><strong>Um cadastro por embalagem.</strong> A mesma ração em 1 kg, 3 kg e 15 kg são três produtos, cada um com código de barras, preço e saldo próprios. Nome padronizado evita cadastros duplicados como "Ração Adulto 15kg" e "Rac. Ad. 15".</li>
+    <li><strong>Entrada pela nota do fornecedor.</strong> O XML da nota alimenta estoque e custo de uma vez. Se o petisco chega em caixa e sai em unidade, o fator de conversão faz a conta certa no saldo.</li>
+    <li><strong>Estoque mínimo nos campeões.</strong> Defina um mínimo para as rações e itens de higiene mais vendidos. O aviso de reposição chega antes da prateleira esvaziar, levando em conta o prazo de entrega do fornecedor.</li>
+    <li><strong>Curva ABC para decidir espaço.</strong> Os itens A ganham lugar de destaque e nunca faltam. Os C, como acessórios que giram pouco, são comprados em quantidade menor.</li>
+    <li><strong>Validade sempre à vista.</strong> Ração e petisco vencem. Organize a prateleira para o mais antigo sair primeiro e confira as datas na contagem do estoque.</li>
+  </ol>
+  <div class="destaque"><strong>Dica:</strong> conte o estoque por partes, um corredor ou uma categoria por semana. Assim a loja não fecha para inventário e as diferenças aparecem cedo, quando ainda dá para descobrir a causa.</div>
+
+  <h2>Banho e tosa: serviço também é venda</h2>
+  <p>O serviço costuma ter margem melhor que a ração, mas é onde mais dinheiro escapa sem ninguém perceber. Trate cada atendimento como uma venda, com preço definido e registro no caixa.</p>
+  <div class="tabela"><table>
+    <tr><th>Situação</th><th>Como organizar</th></tr>
+    <tr><td>Tabela de serviços</td><td>Cadastre banho, tosa e cada adicional (hidratação, corte de unha, escovação) como itens com preço por porte. Ninguém precisa decorar valor nem negociar na hora.</td></tr>
+    <tr><td>Pet chega para o banho</td><td>Registre o atendimento já na entrada, como um orçamento ou pré-venda. O que for acrescentado durante o serviço entra ali mesmo.</td></tr>
+    <tr><td>Tutor vem buscar</td><td>O atendimento vira venda no caixa sem redigitar. É o momento natural de oferecer o petisco ou o shampoo usado no banho.</td></tr>
+    <tr><td>Nota fiscal</td><td>Produto sai com NFC-e ou NF-e. O serviço, em geral, pede NFS-e. Confirme com o contador como sua loja deve emitir cada uma.</td></tr>
+    <tr><td>Pacote mensal</td><td>Se você vende pacotes de banhos, registre a venda e controle quantos já foram usados, para não haver discussão no fim do mês.</td></tr>
+  </table></div>
+  <p>Com serviço e produto no mesmo sistema, o relatório mostra quanto cada lado fatura e qual dá mais margem. Isso ajuda a decidir se vale contratar mais um tosador ou ampliar a área de produtos.</p>
+
+  <h2>Ficha do cliente e recorrência: o tutor que volta todo mês</h2>
+  <p>O maior ativo do pet shop é a lista de clientes. Cada venda registrada no CPF ou no cadastro do cliente conta uma história: qual ração ele compra, de quanto em quanto tempo e quais serviços usa.</p>
+  <ul>
+    <li><strong>Cadastro completo.</strong> Nome do tutor, telefone e, nas observações, o nome, a espécie e o porte do pet. Atender chamando o bicho pelo nome faz diferença.</li>
+    <li><strong>Intervalo de recompra.</strong> Se o cliente leva o mesmo saco a cada quatro semanas, mande uma mensagem pelo WhatsApp alguns dias antes. Uma frase simples resolve: "Oi, a ração do Thor deve estar acabando. Quer que eu separe?"</li>
+    <li><strong>Pedido pronto para retirar.</strong> Com um catálogo digital, o tutor escolhe a ração e os petiscos pelo celular e o pedido chega pronto para a loja separar.</li>
+    <li><strong>Venda a prazo com regra.</strong> Clientes antigos às vezes pedem para pagar no mês. Crediário próprio com limite por cliente e cobrança organizada evita que a fidelidade vire inadimplência.</li>
+  </ul>
+  <p>Comece pelos clientes que mais compram. Dez tutores fiéis bem atendidos valem mais do que uma promoção aberta para todo mundo.</p>
+
+  <h2>Caixa e indicadores que o dono deve olhar</h2>
+  <p>Com produto e serviço entrando no mesmo caixa, a rotina precisa ser firme:</p>
+  <ul>
+    <li><strong>Abertura e fechamento por forma de pagamento.</strong> Pix, cartão e dinheiro conferidos separadamente no fim do dia, com sangria e suprimento lançados.</li>
+    <li><strong>Venda que não para.</strong> Se a internet cair num sábado de movimento, o PDV precisa continuar vendendo e transmitir as notas depois.</li>
+    <li><strong>Troca registrada.</strong> Ração que não agradou ou coleira do tamanho errado voltam ao estoque pela troca, e o caixa fica certo.</li>
+  </ul>
+  <p>Toda semana, olhe quatro números: faturamento de produtos e de serviços separados, margem das rações mais vendidas, itens abaixo do mínimo e clientes que passaram do prazo habitual de recompra sem voltar. Esse último é o mais esquecido e o que mais dá retorno.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Pet shop precisa emitir nota diferente para produto e para banho e tosa?</summary><p>Em geral, sim. A venda de ração e acessórios é mercadoria e sai com NFC-e ou NF-e. O banho e a tosa são serviços e costumam pedir nota fiscal de serviço, a NFS-e, conforme as regras do município. Confirme com o seu contador como a sua loja deve tratar cada caso.</p></details>
+  <details><summary>Como saber a hora certa de lembrar o cliente de comprar ração de novo?</summary><p>Olhe o histórico de compras de cada cliente. Se ele leva o mesmo saco de ração a cada quatro semanas, mande uma mensagem alguns dias antes desse prazo. O intervalo vem dos próprios dados da venda, não de palpite.</p></details>
+  <details><summary>Qual o erro de estoque mais comum em pet shop?</summary><p>Cadastrar a mesma ração várias vezes, uma para cada tamanho de embalagem, sem padrão de nome. O saldo se espalha, a reposição falha e o item mais vendido acaba sem aviso. Um cadastro por embalagem, com nome padronizado, código de barras e estoque mínimo, resolve a maior parte do problema.</p></details>
+
+  <div class="cta">
+    <h3 style="margin-top:0;font-size:1.5rem;color:var(--azul-escuro)">Ração, banho e tosa no mesmo caixa</h3>
+    <p>No ERPPro, a nota do fornecedor entra pelo XML com conversão de caixa para unidade, o estoque avisa quando repor e a curva ABC mostra o que mais gira. O atendimento de banho e tosa pode ser salvo como pré-venda e vira venda no caixa sem redigitar. O PDV2 emite NFC-e e NF-e, o sistema emite NFS-e da própria venda, controla sangria e suprimento e continua vendendo sem internet. Crediário próprio, catálogo digital e cobrança automática ajudam a manter o tutor por perto.</p>
+    <a href="https://erppro.com.br/">Conheça o sistema para lojas com PDV e emissor fiscal do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de gestão de pet shop</footer>
+</body>
+</html>

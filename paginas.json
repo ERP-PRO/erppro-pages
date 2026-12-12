@@ -144,6 +144,15 @@
       "palavra_chave": "sistema para papelaria",
       "link_site": "https://erppro.com.br/sistema-para-papelarias-e-material-escolar/",
       "publicado_em": "2026-12-11"
+    },
+    {
+      "slug": "gestao-pet-shop",
+      "titulo": "Gestão de pet shop: produtos, serviços e cliente que volta",
+      "resumo": "Estoque de ração por embalagem, banho e tosa registrados como venda, ficha do tutor e lembrete de recompra no tempo certo.",
+      "icone": "🐾",
+      "palavra_chave": "gestão de pet shop",
+      "link_site": "https://erppro.com.br/",
+      "publicado_em": "2026-12-12"
     }
   ],
   "fora_do_pages_dev": [
