@@ -153,6 +153,15 @@
       "palavra_chave": "gestão de pet shop",
       "link_site": "https://erppro.com.br/",
       "publicado_em": "2026-12-12"
+    },
+    {
+      "slug": "gestao-agropecuaria",
+      "titulo": "Gestão de agropecuária: estoque sazonal e venda a prazo",
+      "resumo": "Como preparar o estoque para a safra, vender ração a granel, controlar validade de medicamento e dar prazo ao produtor sem virar calote.",
+      "icone": "🌾",
+      "palavra_chave": "sistema para lojas de agropecuária",
+      "link_site": "https://erppro.com.br/sistema-para-lojas-de-agropecuaria/",
+      "publicado_em": "2026-12-13"
     }
   ],
   "fora_do_pages_dev": [

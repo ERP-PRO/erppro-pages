@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestão de agropecuária: estoque sazonal e venda a prazo | ERPPro</title>
+<meta name="description" content="Guia prático de gestão de agropecuária: estoque que acompanha a safra, ração vendida a granel, lote e validade de medicamento veterinário e venda a prazo para o produtor sem virar calote. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/gestao-agropecuaria/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gestão de agropecuária: estoque sazonal e venda a prazo sob controle">
+<meta property="og:description" content="Como organizar a agropecuária para a safra e a entressafra: compra planejada, venda fracionada, validade sob controle e fiado com regra.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Gestão de agropecuária: estoque sazonal e venda a prazo sob controle",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-13",
+      "author": {
+        "@type": "Person",
+        "name": "Adriano Fernandes"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ERPPro",
+        "url": "https://erppro.com.br/"
+      },
+      "about": [
+        "gestão de agropecuária",
+        "sistema para lojas de agropecuária",
+        "estoque sazonal",
+        "venda a prazo",
+        "venda fracionada"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como vender ração a granel sem bagunçar o estoque?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Defina no cadastro a unidade de venda de cada produto: saco, quilo, litro ou peça. Na entrada da nota do fornecedor, o fator de conversão transforma o saco comprado em quilos no saldo. Assim o estoque baixa certo a cada venda fracionada e a diferença aparece logo na contagem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vale a pena vender a prazo para produtor rural?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para muitas agropecuárias, sim, porque o produtor recebe na colheita ou na venda dos animais. O segredo é ter regra: limite por cliente, vencimento combinado em cada parcela e acompanhamento do contas a receber. Sem isso, o fiado cresce na safra e vira prejuízo na entressafra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como me preparar para a época de maior movimento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Olhe o histórico de vendas do mesmo período do ano anterior, separe os itens que mais giraram e programe a compra com antecedência, considerando o prazo do fornecedor. Depois do pico, confira o que sobrou e ajuste o estoque mínimo para não ficar com dinheiro parado."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .tabela{overflow-x:auto}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Segmentos</span>
+    <h1>Gestão de agropecuária: estoque sazonal e venda a prazo sob controle</h1>
+    <p>Na agropecuária, o calendário manda: tem mês em que o balcão não para e mês em que a loja fica quieta. No mesmo dia passam o produtor que leva sementes para o plantio, o sitiante que compra ração em quilo e o vizinho que só quer um vermífugo para o cachorro. Veja como organizar estoque, validade e venda a prazo para atravessar a safra e a entressafra com o caixa no azul.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Por que a agropecuária exige uma gestão diferente</h2>
+  <p>Poucos varejos juntam tantas lógicas de estoque debaixo do mesmo teto. A agropecuária vende produto pesado em saco, produto fracionado no quilo, medicamento com data para vencer e ferramenta por peça. E ainda depende do ritmo do campo, que concentra as compras em poucas semanas do ano. Quem não se organiza costuma tropeçar em três pontos:</p>
+  <div class="grid">
+    <div class="card"><h3>🌱 Falta na hora do plantio</h3><p>O produtor chega para comprar no auge da época e a loja não tem. Ele resolve em outro lugar e leva a compra inteira junto.</p></div>
+    <div class="card"><h3>💊 Medicamento vencido na prateleira</h3><p>Vacina, vermífugo e antibiótico têm validade curta. Sem controle de lote, o prejuízo só aparece quando já não dá para vender.</p></div>
+    <div class="card"><h3>📒 Fiado que não volta</h3><p>A venda a prazo é parte da cultura do campo, mas anotada no caderno ela vira uma conta que ninguém sabe ao certo quanto vale.</p></div>
+  </div>
+  <p>A boa notícia é que os três problemas têm a mesma base de solução: cadastro bem feito, toda saída registrada e o histórico de vendas usado para decidir antes.</p>
+
+  <h2>Estoque sazonal: comprar no tempo do campo</h2>
+  <p>O erro clássico é comprar pela memória. Na safra, a loja acha que vendeu muito e exagera no pedido; na entressafra, fica com dinheiro parado em sacaria ocupando o depósito. O histórico de vendas resolve esse chute.</p>
+  <ol class="passos">
+    <li><strong>Olhe o mesmo período do ano anterior.</strong> O relatório de vendas por produto mostra o que saiu em cada mês. É a melhor previsão que você tem do próximo pico.</li>
+    <li><strong>Separe os campeões da época.</strong> Com a curva ABC, os itens A de cada temporada ganham prioridade na compra e lugar de destaque. Os itens C entram em quantidade menor.</li>
+    <li><strong>Ajuste o estoque mínimo antes do pico.</strong> O mínimo de um item que dispara no plantio não pode ser o mesmo da entressafra. Suba antes da temporada e baixe quando ela passar.</li>
+    <li><strong>Conte com o prazo do fornecedor.</strong> O aviso de reposição precisa chegar com folga para o pedido ser entregue antes de o produto acabar, e não depois.</li>
+    <li><strong>Feche a temporada com balanço.</strong> Terminado o pico, confira o que sobrou, veja o que encalhou e use isso para calibrar a compra do ano seguinte.</li>
+  </ol>
+  <div class="destaque"><strong>Dica:</strong> calcule o custo de reposição completo, com frete e impostos. Em produto pesado, o frete muda bastante a margem, e um preço que parecia bom pode estar no prejuízo.</div>
+
+  <h2>Venda fracionada, lote e validade: três estoques na mesma loja</h2>
+  <p>Cada tipo de produto pede um cuidado diferente no cadastro. Acertar isso uma vez evita diferença de estoque o ano inteiro.</p>
+  <div class="tabela"><table>
+    <tr><th>Tipo de produto</th><th>Como organizar</th></tr>
+    <tr><td>Ração e sal mineral a granel</td><td>Defina a unidade de venda no cadastro (quilo, saco ou litro). Na entrada da nota, o fator de conversão transforma o saco comprado em quilos no saldo, e cada venda fracionada baixa a quantidade certa.</td></tr>
+    <tr><td>Medicamento veterinário e vacina</td><td>Registre lote e validade na entrada. Na prateleira, o mais antigo sai primeiro. Revise as datas toda semana e trate o que está perto de vencer antes que vire perda.</td></tr>
+    <tr><td>Sementes</td><td>Cadastre por variedade e embalagem, com lote e validade quando o produto exigir. Isso facilita responder ao cliente que volta perguntando qual levou na safra anterior.</td></tr>
+    <tr><td>Ferramentas e acessórios</td><td>Venda por peça, com código de barras e etiqueta. Marca e referência no cadastro ajudam o balconista a achar o item certo sem procurar no depósito.</td></tr>
+    <tr><td>Produtos com regra própria</td><td>Defensivos e alguns medicamentos têm exigências legais de venda e armazenamento. Confirme com o responsável técnico e o contador o que se aplica à sua loja.</td></tr>
+  </table></div>
+  <p>A entrada pela nota do fornecedor, lendo o XML, poupa digitação e evita o erro mais comum: lançar o saco como se fosse quilo, ou o contrário.</p>
+
+  <h2>Venda a prazo para o produtor: fiado com regra</h2>
+  <p>O produtor muitas vezes só recebe quando colhe ou vende os animais. Negar o prazo pode significar perder o cliente; dar prazo sem controle pode significar perder o dinheiro. O caminho do meio é o crediário próprio com regras claras:</p>
+  <ul>
+    <li><strong>Limite por cliente.</strong> Defina quanto cada um pode comprar a prazo, de acordo com o histórico de pagamento. Cliente novo começa com limite menor.</li>
+    <li><strong>Parcelas com vencimento.</strong> Cada venda a prazo vira contas a receber com parcelas e datas. Nada de "acerto quando der".</li>
+    <li><strong>Vencimento alinhado com a colheita.</strong> Combine a data de pagamento com a época em que o cliente costuma receber. Fica mais fácil para ele pagar em dia.</li>
+    <li><strong>Prazo separado no fechamento.</strong> No fim do dia, a venda a prazo aparece à parte do dinheiro, do Pix e do cartão. Assim o caixa fecha certo e o dono enxerga quanto saiu sem entrar.</li>
+    <li><strong>Cobrança antes do atraso.</strong> Um lembrete educado perto do vencimento resolve mais do que uma cobrança dura meses depois.</li>
+  </ul>
+  <p>Antes da safra, revise a lista de quem está devendo. Liberar mais crédito para quem não pagou a temporada anterior é a forma mais rápida de transformar faturamento em prejuízo.</p>
+
+  <h2>Balcão e nota fiscal no dia a dia</h2>
+  <p>A agropecuária atende públicos muito diferentes no mesmo balcão, e o atendimento precisa ser rápido para todos:</p>
+  <ul>
+    <li><strong>Busca rápida.</strong> Produto achado por código de barras, descrição, marca ou referência, sem o balconista ir ao depósito conferir.</li>
+    <li><strong>Orçamento para pedido grande.</strong> O produtor que pede preço de uma lista inteira recebe o orçamento, pensa e, quando aprova, ele vira venda sem redigitar.</li>
+    <li><strong>Nota certa.</strong> NFC-e para o consumidor no balcão e NF-e quando o cliente precisa, com NCM, CFOP e tributação conferidos antes do envio.</li>
+    <li><strong>Venda que não para.</strong> Loja em cidade pequena ou beira de estrada sofre com internet instável. O PDV precisa continuar vendendo mesmo assim.</li>
+  </ul>
+  <p>Toda semana, olhe quatro números: vendas por categoria comparadas com o mesmo período do ano anterior, itens abaixo do mínimo, produtos com validade próxima e total a receber de vendas a prazo, separado por vencido e a vencer.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Como vender ração a granel sem bagunçar o estoque?</summary><p>Defina no cadastro a unidade de venda de cada produto: saco, quilo, litro ou peça. Na entrada da nota do fornecedor, o fator de conversão transforma o saco comprado em quilos no saldo. Assim o estoque baixa certo a cada venda fracionada e a diferença aparece logo na contagem.</p></details>
+  <details><summary>Vale a pena vender a prazo para produtor rural?</summary><p>Para muitas agropecuárias, sim, porque o produtor recebe na colheita ou na venda dos animais. O segredo é ter regra: limite por cliente, vencimento combinado em cada parcela e acompanhamento do contas a receber. Sem isso, o fiado cresce na safra e vira prejuízo na entressafra.</p></details>
+  <details><summary>Como me preparar para a época de maior movimento?</summary><p>Olhe o histórico de vendas do mesmo período do ano anterior, separe os itens que mais giraram e programe a compra com antecedência, considerando o prazo do fornecedor. Depois do pico, confira o que sobrou e ajuste o estoque mínimo para não ficar com dinheiro parado.</p></details>
+
+  <div class="cta">
+    <h3 style="margin-top:0;font-size:1.5rem;color:var(--azul-escuro)">Safra, balcão e prazo no mesmo sistema</h3>
+    <p>No ERPPro, cada produto tem a sua unidade de venda (saco, quilo, litro ou peça) e a nota do fornecedor entra pelo XML com fator de conversão. Lote e validade ficam registrados onde o produto exige, o estoque avisa quando repor e a curva ABC mostra o que mais gira. A venda a prazo pelo crediário próprio vira contas a receber com parcelas e vencimentos, e aparece separada no fechamento do caixa. O PDV2 emite NFC-e e NF-e e continua vendendo mesmo sem internet.</p>
+    <a href="https://erppro.com.br/sistema-para-lojas-de-agropecuaria/">Conheça o sistema para lojas de agropecuária do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de gestão de agropecuária</footer>
+</body>
+</html>
