@@ -180,6 +180,15 @@
       "palavra_chave": "sistema para mercadinhos",
       "link_site": "https://erppro.com.br/sistema-para-mercadinhos/",
       "publicado_em": "2026-12-15"
+    },
+    {
+      "slug": "transferencia-de-estoque-entre-filiais",
+      "titulo": "Várias lojas: transferência de estoque entre filiais sem perder mercadoria no caminho",
+      "resumo": "Saldo separado por loja, pedido, saída, trânsito e recebimento conferido, com reposição decidida pelo giro de cada filial.",
+      "icone": "🔁",
+      "palavra_chave": "sistema para varejo com várias filiais",
+      "link_site": "https://erppro.com.br/sistema-para-varejo/",
+      "publicado_em": "2026-12-16"
     }
   ],
   "fora_do_pages_dev": [
