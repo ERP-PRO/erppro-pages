@@ -189,6 +189,15 @@
       "palavra_chave": "sistema para varejo com várias filiais",
       "link_site": "https://erppro.com.br/sistema-para-varejo/",
       "publicado_em": "2026-12-16"
+    },
+    {
+      "slug": "venda-sob-encomenda",
+      "titulo": "Venda sob encomenda: como organizar a loja para não perder nenhum pedido",
+      "resumo": "Pedido completo no sistema, sinal combinado, prazo com folga, status diário e mercadoria separada até a retirada.",
+      "icone": "📦",
+      "palavra_chave": "venda sob encomenda",
+      "link_site": "https://erppro.com.br/erp/",
+      "publicado_em": "2026-12-17"
     }
   ],
   "fora_do_pages_dev": [
