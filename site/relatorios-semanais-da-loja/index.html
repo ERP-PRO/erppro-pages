@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relatórios que o dono da loja deve olhar toda semana | ERPPro</title>
+<meta name="description" content="Os relatórios da loja que valem 30 minutos por semana: vendas, ticket médio, margem, formas de pagamento, estoque parado, contas a receber e alertas, com o que fazer em cada um. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/relatorios-semanais-da-loja/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Relatórios que o dono da loja deve olhar toda semana (e o que fazer com cada um)">
+<meta property="og:description" content="Vendas, margem, estoque e financeiro: a rotina de 30 minutos da segunda-feira para decidir com número, e não no achismo.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Relatórios que o dono da loja deve olhar toda semana (e o que fazer com cada um)",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-18",
+      "author": {
+        "@type": "Person",
+        "name": "Adriano Fernandes"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ERPPro",
+        "url": "https://erppro.com.br/"
+      },
+      "about": [
+        "relatórios gerenciais",
+        "indicadores de varejo",
+        "ticket médio",
+        "margem bruta",
+        "dashboard para loja"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quais relatórios o dono de loja deve acompanhar toda semana?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quatro blocos resolvem a maior parte das decisões: vendas e ticket médio comparados com a semana anterior, margem e divisão por forma de pagamento, estoque (o que acabou, o que está baixo e o que está parado) e financeiro (contas a receber e a pagar dos próximos dias, títulos vencidos e diferenças de caixa)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Com que frequência devo olhar os relatórios da loja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O resumo do dia pode ser visto em poucos minutos, todos os dias. A análise com calma, comparando períodos e decidindo compras, promoções e cobranças, funciona melhor uma vez por semana, sempre no mesmo dia. O fechamento do mês fica para conferir tendência e metas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que a margem do relatório não bate com o que eu imaginava?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quase sempre o problema está no custo cadastrado. A margem só é confiável quando o custo de cada produto é atualizado na entrada da mercadoria, com frete e impostos considerados. Produto com custo zerado ou antigo distorce o relatório inteiro."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .tabela{overflow-x:auto}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Gestão</span>
+    <h1>Relatórios que o dono da loja deve olhar toda semana (e o que fazer com cada um)</h1>
+    <p>Todo sistema de loja tem dezenas de relatórios, e a maioria dos donos não abre nenhum. Não por preguiça: falta saber por onde começar e o que fazer com o número depois de ver. Este guia separa os poucos relatórios que realmente mudam decisões e transforma a leitura em uma rotina de meia hora, sempre no mesmo dia da semana.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Vendas da semana: o termômetro da loja</h2>
+  <p>O primeiro olhar é sempre para quanto a loja vendeu. Mas o número sozinho diz pouco. R$ 18 mil na semana é bom ou ruim? Depende de com o que você compara. Por isso, todo número de venda precisa de uma referência:</p>
+  <div class="grid">
+    <div class="card"><h3>📅 Contra a semana anterior</h3><p>Mostra a direção do momento. Compare dia com dia: segunda com segunda, sábado com sábado. Cada dia da semana tem um movimento próprio.</p></div>
+    <div class="card"><h3>📆 Contra o ano passado</h3><p>Tira o efeito da época. Dezembro sempre vende mais que novembro; a pergunta certa é se este dezembro está melhor que o anterior.</p></div>
+    <div class="card"><h3>🎯 Contra a meta</h3><p>Diz se você está no caminho do mês. Se a primeira quinzena ficou abaixo, ainda dá tempo de agir na segunda.</p></div>
+  </div>
+  <p>Junto com o faturamento, olhe o <strong>ticket médio</strong> (o valor médio de cada venda) e a <strong>quantidade de atendimentos</strong>. Os dois explicam o porquê do resultado. Venda caiu com o mesmo número de clientes? O ticket caiu: o vendedor está oferecendo menos complementos, ou os produtos de valor maior acabaram. Venda caiu com o ticket estável? Entrou menos gente: aí a conversa é sobre movimento, vitrine e divulgação.</p>
+  <p>Feche o bloco olhando os <strong>produtos mais vendidos</strong>. Eles são a sua lista de "nunca pode faltar" da semana que vem.</p>
+
+  <h2>Margem e formas de pagamento: quanto sobra de verdade</h2>
+  <p>Faturar bem e sobrar pouco é o problema mais comum do varejo, e ele não aparece no relatório de vendas. Aparece na margem.</p>
+  <p>A <strong>margem bruta</strong> mostra quanto fica da venda depois de tirar o custo da mercadoria. Acompanhe a margem da semana contra a sua meta e, quando ela cair, procure três suspeitos: desconto dado demais no balcão, produto de margem baixa vendendo mais que o normal e custo de reposição que subiu sem o preço de venda acompanhar.</p>
+  <div class="destaque"><strong>Atenção:</strong> margem só é confiável se o custo estiver certo. Se a entrada de mercadoria não atualiza o custo de cada produto, o relatório mostra uma margem que não existe. Produto com custo zerado aparece com 100% de margem e engana a média inteira.</div>
+  <p>Na mesma tela, veja a <strong>divisão por forma de pagamento</strong>: dinheiro, Pix, débito, crédito à vista, parcelado e crediário. Ela responde duas perguntas importantes. A primeira é de custo: quanto da venda está indo para taxas de cartão. A segunda é de prazo: quanto do que você vendeu hoje só vai virar dinheiro daqui a 30, 60 ou 90 dias. Uma semana excelente toda no parcelado pode significar aperto de caixa no mês seguinte.</p>
+
+  <h2>Estoque: o que falta, o que sobra e o que está parado</h2>
+  <p>Estoque é dinheiro em forma de mercadoria. O relatório semanal de estoque serve para colocar esse dinheiro no lugar certo. Separe a leitura em três listas:</p>
+  <div class="tabela"><table>
+    <tr><th>Lista</th><th>O que mostra</th><th>O que fazer</th></tr>
+    <tr><td>Abaixo do mínimo</td><td>Itens que vão acabar antes da próxima compra.</td><td>Vira o pedido de compra da semana, começando pelos mais vendidos.</td></tr>
+    <tr><td>Vendido sem estoque</td><td>Produto que saiu no caixa com saldo zerado ou negativo.</td><td>Sinal de nota de entrada não lançada ou cadastro duplicado. Corrija antes que o saldo vire ficção.</td></tr>
+    <tr><td>Parado há muito tempo</td><td>Itens sem nenhuma venda há semanas.</td><td>Mude de lugar na loja, monte kit, faça promoção ou devolva ao fornecedor. Não recompre.</td></tr>
+  </table></div>
+  <p>Uma regra simples ajuda: antes de assinar qualquer pedido de compra, abra a lista de parados. É muito comum o dono comprar mais de uma categoria que já tem prateleira cheia de itens que não giram.</p>
+  <p>Se a loja usa a curva ABC, a reunião de segunda é o momento de conferir se algum item A está perto de faltar. Falta de item A é venda perdida que não volta.</p>
+
+  <h2>Financeiro e alertas: o que vence e o que não bateu</h2>
+  <p>O último bloco olha para frente. Em vez de perguntar quanto entrou, pergunte quanto vai entrar e sair nos próximos dias.</p>
+  <ul>
+    <li><strong>A receber na semana.</strong> Parcelas de crediário, boletos e repasses de cartão previstos. É o dinheiro com que você pode contar.</li>
+    <li><strong>A pagar na semana.</strong> Fornecedores, aluguel, folha, impostos. Coloque lado a lado com o a receber e veja se a conta fecha. Se não fecha, você descobre na segunda, não na sexta.</li>
+    <li><strong>Títulos vencidos.</strong> Clientes em atraso. Quanto antes a cobrança começa, maior a chance de receber, e com conversa mais leve.</li>
+    <li><strong>Fluxo de caixa das próximas semanas.</strong> Mostra o mês que vem antes de ele chegar e ajuda a decidir se dá para fazer aquela compra maior agora ou se é melhor esperar.</li>
+  </ul>
+  <p>Por fim, os <strong>alertas</strong> que não podem passar uma semana sem resposta: caixa fechado com diferença, notas de compra pendentes de lançamento, certificado digital perto de vencer e, para quem tem mais de uma loja, transferência com divergência entre o que saiu e o que chegou. Cada alerta desses é um problema pequeno hoje que vira um problema grande se ficar esquecido.</p>
+
+  <h2>A rotina de 30 minutos da segunda-feira</h2>
+  <p>Relatório só funciona com hábito. Escolha um dia e um horário fixos (a segunda de manhã, antes de a loja encher, costuma funcionar bem) e siga sempre a mesma ordem:</p>
+  <ol class="passos">
+    <li><strong>Vendas (5 minutos).</strong> Faturamento, ticket médio e atendimentos contra a semana anterior e o mesmo período do ano passado. Anote em uma frase o que mudou.</li>
+    <li><strong>Margem e pagamento (5 minutos).</strong> A margem ficou dentro da meta? A fatia do parcelado cresceu?</li>
+    <li><strong>Estoque (10 minutos).</strong> Lista de abaixo do mínimo vira pedido de compra. Lista de parados vira ação de vitrine ou promoção.</li>
+    <li><strong>Financeiro (5 minutos).</strong> A receber contra a pagar da semana, títulos vencidos para cobrar e o saldo previsto.</li>
+    <li><strong>Alertas e decisões (5 minutos).</strong> Resolva ou delegue cada alerta e escreva no máximo três decisões da semana, com o nome de quem faz.</li>
+  </ol>
+  <p>Na segunda seguinte, comece conferindo se as três decisões foram cumpridas. É isso que transforma relatório em resultado: menos tempo olhando número e mais tempo agindo sobre ele.</p>
+  <p>Se a equipe for participar, defina quem vê o quê. O vendedor pode acompanhar as próprias vendas e a meta; financeiro e margem ficam com o dono ou o gerente.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Quais relatórios o dono de loja deve acompanhar toda semana?</summary><p>Quatro blocos resolvem a maior parte das decisões: vendas e ticket médio comparados com a semana anterior, margem e divisão por forma de pagamento, estoque (o que acabou, o que está baixo e o que está parado) e financeiro (contas a receber e a pagar dos próximos dias, títulos vencidos e diferenças de caixa).</p></details>
+  <details><summary>Com que frequência devo olhar os relatórios da loja?</summary><p>O resumo do dia pode ser visto em poucos minutos, todos os dias. A análise com calma, comparando períodos e decidindo compras, promoções e cobranças, funciona melhor uma vez por semana, sempre no mesmo dia. O fechamento do mês fica para conferir tendência e metas.</p></details>
+  <details><summary>Por que a margem do relatório não bate com o que eu imaginava?</summary><p>Quase sempre o problema está no custo cadastrado. A margem só é confiável quando o custo de cada produto é atualizado na entrada da mercadoria, com frete e impostos considerados. Produto com custo zerado ou antigo distorce o relatório inteiro.</p></details>
+
+  <div class="cta">
+    <h3 style="margin-top:0;font-size:1.5rem;color:var(--azul-escuro)">O painel do dono abre com a semana pronta</h3>
+    <p>No ERPPro, a tela inicial já mostra as vendas do dia comparadas com o mesmo dia da semana anterior, ticket médio, margem bruta contra a meta, o a receber da semana, os produtos mais vendidos e a divisão por forma de pagamento, com alertas de títulos vencidos, venda sem estoque, certificado vencendo, notas de compra pendentes e caixa fechado com diferença. Os relatórios de vendas, estoque, fluxo de caixa e financeiro trazem os detalhes, em tempo real e também no celular. O operador de caixa vê só as próprias vendas; financeiro e relatórios ficam com quem você autorizar.</p>
+    <a href="https://erppro.com.br/relatorios-e-dashboards/">Veja os relatórios e dashboards do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de relatórios semanais da loja</footer>
+</body>
+</html>
