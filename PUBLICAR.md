@@ -66,3 +66,4 @@ Dono: Adriano Fernandes (ERPPro). Responda a ele em português, direto, tom leve
 22. Relatórios que o dono da loja deve olhar toda semana
 23. Como reduzir perdas e furtos no varejo
 24. Atendimento pelo WhatsApp: organizar pedidos e orçamentos
+25. Trocas e devoluções na loja: como organizar o pós-Natal
