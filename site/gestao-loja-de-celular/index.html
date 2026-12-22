@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestão de loja de celular: assistência técnica, acessórios e caixa sob controle | ERPPro</title>
+<meta name="description" content="Guia prático de gestão de loja de celular: ordem de serviço para cada aparelho, estoque de capas e películas por modelo, venda de aparelhos com nota, garantia combinada e caixa que fecha. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/gestao-loja-de-celular/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gestão de loja de celular: assistência técnica, acessórios e caixa sob controle">
+<meta property="og:description" content="Como organizar a loja que vende aparelhos e acessórios e ainda faz conserto: cada aparelho com sua ordem de serviço, estoque que bate e caixa sem surpresa.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Gestão de loja de celular: assistência técnica, acessórios e caixa sob controle",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-22",
+      "author": {
+        "@type": "Person",
+        "name": "Adriano Fernandes"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ERPPro",
+        "url": "https://erppro.com.br/"
+      },
+      "about": [
+        "gestão de loja de celular",
+        "sistema para loja de celular",
+        "assistência técnica de celular",
+        "ordem de serviço",
+        "estoque de acessórios"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Loja de celular que também faz conserto precisa emitir nota de serviço?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em geral, sim. A venda de aparelhos, capas e carregadores é mercadoria e sai com NFC-e ou NF-e. O conserto é serviço e costuma pedir a NFS-e, conforme as regras do município. Peça ao seu contador para confirmar como a loja deve tratar cada caso, principalmente quando o reparo usa peça."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que anotar quando o cliente deixa o aparelho para conserto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os dados do cliente, marca, modelo, número de série ou IMEI, estado físico (riscos, tela trincada, tampa), acessórios deixados junto, o defeito nas palavras do cliente, o prazo e o valor aprovado. Tirar fotos do aparelho na frente do cliente evita discussão na retirada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o erro de estoque mais comum em loja de celular?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cadastrar capas e películas de forma genérica, sem separar por modelo de aparelho. O saldo fica errado, o vendedor procura no depósito um item que não existe e a loja compra de novo o que já tem. Um cadastro por modelo, com código de barras e estoque mínimo nos mais vendidos, resolve a maior parte do problema."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .tabela{overflow-x:auto}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Segmentos</span>
+    <h1>Gestão de loja de celular: assistência técnica, acessórios e caixa sob controle</h1>
+    <p>A loja de celular vive de três negócios ao mesmo tempo: o aparelho, que custa caro e gira devagar; o acessório, que é barato e sai o dia inteiro; e a assistência técnica, que traz o cliente de volta e guarda o aparelho dele dentro da sua loja. Veja como organizar cada um sem que um bagunce o outro.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Por que a loja de celular exige uma gestão diferente</h2>
+  <p>Numa loja de roupas, o cliente entra, escolhe e paga. Na loja de celular, boa parte do movimento nem é venda: é alguém deixando um aparelho com a tela trincada, voltando para saber se ficou pronto ou reclamando que a bateria trocada na semana passada ainda descarrega rápido. Sem método, três problemas aparecem sempre:</p>
+  <div class="grid">
+    <div class="card"><h3>📱 "Esse risco não estava aí"</h3><p>O aparelho entrou sem registro do estado e, na retirada, vira palavra da loja contra a do cliente.</p></div>
+    <div class="card"><h3>🔌 Película que "tem no sistema" mas não tem na gaveta</h3><p>Capas e películas cadastradas de forma genérica deixam o saldo errado e a compra no chute.</p></div>
+    <div class="card"><h3>💸 Conserto que não passou pelo caixa</h3><p>O técnico fez o reparo, o cliente pagou no Pix do balcão e ninguém registrou a peça usada.</p></div>
+  </div>
+  <p>Os três se resolvem com a mesma ideia: todo aparelho que entra tem uma ordem de serviço, todo produto tem cadastro por modelo e todo dinheiro passa pelo caixa.</p>
+
+  <h2>Assistência técnica: cada aparelho com sua ordem de serviço</h2>
+  <p>A ordem de serviço é o documento que protege a loja e o cliente. Ela acompanha o aparelho da entrada até a entrega e deixa claro o que foi combinado.</p>
+  <ol class="passos">
+    <li><strong>Entrada com o cliente na frente.</strong> Anote marca, modelo, número de série ou IMEI, cor e o estado físico: riscos, tela, tampa, botões. Liste o que veio junto, como capa, chip ou cartão de memória. Uma foto rápida do aparelho encerra qualquer dúvida depois.</li>
+    <li><strong>Defeito nas palavras do cliente.</strong> "Não carrega", "caiu na água", "tela piscando". O diagnóstico do técnico vem depois, separado, para ninguém confundir queixa com causa.</li>
+    <li><strong>Orçamento aprovado antes do reparo.</strong> Peça, mão de obra e prazo. Só comece o conserto com o sim do cliente registrado, de preferência por escrito ou por mensagem.</li>
+    <li><strong>Peça usada sai do estoque.</strong> A tela ou o conector aplicados no reparo precisam baixar do saldo. Sem isso, o estoque de peças vira um mistério e o custo real do conserto some.</li>
+    <li><strong>Conclusão e aviso.</strong> Aparelho pronto, OS concluída e mensagem para o cliente buscar. Aparelho esquecido na prateleira ocupa espaço e responsabilidade.</li>
+  </ol>
+  <div class="destaque"><strong>Dica:</strong> combine e escreva na OS o prazo de garantia do serviço e o que ela cobre. A peça trocada tem garantia; uma nova queda, não. Deixar isso claro na entrada evita a discussão mais comum da assistência.</div>
+
+  <h2>Estoque de acessórios: o modelo do aparelho manda no cadastro</h2>
+  <p>Capas, películas, carregadores e fones são o pão de cada dia da loja. São itens baratos, pequenos e com muitas variações, exatamente o tipo de produto que some do controle.</p>
+  <ul>
+    <li><strong>Um cadastro por modelo.</strong> A película do modelo X e a do modelo Y são produtos diferentes, cada um com código de barras e saldo próprios. "Película diversa" no cadastro é saldo errado garantido.</li>
+    <li><strong>Etiqueta em tudo.</strong> Item que passa no leitor sai do estoque certo. Item digitado à mão costuma sair como "o primeiro que apareceu na busca".</li>
+    <li><strong>Entrada pela nota do fornecedor.</strong> O XML da nota de compra alimenta estoque e custo de uma vez, sem digitar dezenas de linhas de capinha.</li>
+    <li><strong>Estoque mínimo nos campeões.</strong> As películas e capas dos modelos mais vendidos não podem faltar. Defina um mínimo e compre antes de zerar.</li>
+    <li><strong>Curva ABC contra o encalhe.</strong> Modelo de aparelho sai de linha e leva junto a capa dele. Os itens C, parados há meses, merecem kit, desconto ou combo com a próxima película antes de virarem prejuízo.</li>
+  </ul>
+  <p>Conte o estoque por partes, uma gaveta ou uma categoria por semana. Acessório pequeno é o que mais some, e a diferença descoberta cedo ainda tem explicação.</p>
+
+  <h2>Venda de aparelhos: nota, garantia e pagamento combinados</h2>
+  <p>O aparelho é a venda de maior valor da loja e a que mais pede cuidado com papel e pagamento.</p>
+  <div class="tabela"><table>
+    <tr><th>Momento</th><th>Como organizar</th></tr>
+    <tr><td>Cadastro do aparelho</td><td>Cada modelo e cada capacidade de memória é um produto próprio, com preço e saldo. Aparelho seminovo merece cadastro separado do novo, com o estado descrito.</td></tr>
+    <tr><td>Pagamento</td><td>Cliente que paga parte no Pix, parte no cartão e dá uma entrada em dinheiro precisa de pagamento múltiplo no caixa, cada parte lançada na forma certa.</td></tr>
+    <tr><td>Nota fiscal</td><td>Aparelho sai com NFC-e ou NF-e. O comprovante enviado pelo WhatsApp fica guardado no celular do cliente, útil na hora de acionar a garantia.</td></tr>
+    <tr><td>Oferta na hora certa</td><td>Quem compra aparelho precisa de capa e película. O vendedor oferece no balcão, e o combo já sai na mesma venda.</td></tr>
+    <tr><td>Troca</td><td>Defeito ou arrependimento dentro da regra da loja: a troca volta o item ao estoque e o vale-troca registra o crédito do cliente.</td></tr>
+  </table></div>
+
+  <h2>Caixa e números que o dono deve olhar toda semana</h2>
+  <p>Com venda de produto e cobrança de serviço entrando no mesmo balcão, o caixa precisa de rotina firme:</p>
+  <ul>
+    <li><strong>Tudo passa pelo caixa.</strong> O conserto pago no Pix entra como venda, com a OS ligada a ela. Pix do balcão sem registro é o maior ralo de dinheiro da assistência.</li>
+    <li><strong>Fechamento por forma de pagamento.</strong> Dinheiro, Pix e cartão conferidos separadamente, com sangria e suprimento lançados.</li>
+    <li><strong>Venda que não para.</strong> Se a internet cair num sábado cheio, o caixa precisa continuar vendendo e emitir a nota em contingência.</li>
+  </ul>
+  <p>Toda semana, olhe cinco números: faturamento de aparelhos, de acessórios e de assistência separados; margem dos acessórios mais vendidos; quantas ordens de serviço estão abertas e há quanto tempo; aparelhos prontos que o cliente ainda não buscou; e itens abaixo do mínimo. OS parada há muitos dias costuma esconder peça que não chegou ou cliente que não foi avisado.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Loja de celular que também faz conserto precisa emitir nota de serviço?</summary><p>Em geral, sim. A venda de aparelhos, capas e carregadores é mercadoria e sai com NFC-e ou NF-e. O conserto é serviço e costuma pedir a NFS-e, conforme as regras do município. Peça ao seu contador para confirmar como a loja deve tratar cada caso, principalmente quando o reparo usa peça.</p></details>
+  <details><summary>O que anotar quando o cliente deixa o aparelho para conserto?</summary><p>Os dados do cliente, marca, modelo, número de série ou IMEI, estado físico (riscos, tela trincada, tampa), acessórios deixados junto, o defeito nas palavras do cliente, o prazo e o valor aprovado. Tirar fotos do aparelho na frente do cliente evita discussão na retirada.</p></details>
+  <details><summary>Qual o erro de estoque mais comum em loja de celular?</summary><p>Cadastrar capas e películas de forma genérica, sem separar por modelo de aparelho. O saldo fica errado, o vendedor procura no depósito um item que não existe e a loja compra de novo o que já tem. Um cadastro por modelo, com código de barras e estoque mínimo nos mais vendidos, resolve a maior parte do problema.</p></details>
+
+  <div class="cta">
+    <h3 style="margin-top:0;font-size:1.5rem;color:var(--azul-escuro)">Assistência, acessórios e aparelhos no mesmo sistema</h3>
+    <p>No ERPPro, a ordem de serviço guarda o atendimento de cada aparelho, da entrada à conclusão. A nota do fornecedor entra pelo XML e atualiza estoque e contas a pagar, o estoque mínimo avisa a hora de repor e a curva ABC mostra o que gira. O PDV2 aceita pagamento múltiplo, faz trocas e vale-troca, emite NFC-e e NF-e, envia o comprovante pelo WhatsApp e continua vendendo sem internet. E o painel do dono mostra as vendas do dia direto no celular.</p>
+    <a href="https://erppro.com.br/sistema-para-loja-de-celular/">Conheça o sistema para loja de celular do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de gestão de loja de celular</footer>
+</body>
+</html>
