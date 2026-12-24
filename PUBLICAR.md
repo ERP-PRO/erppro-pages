@@ -6,7 +6,7 @@ Dono: Adriano Fernandes (ERPPro). Responda a ele em português, direto, tom leve
 
 ## O que fazer em cada rodada (1 guia novo por dia)
 
-1. **Escolher o tema**: pegue o primeiro item da fila abaixo que ainda não esteja em `paginas.json` (nem em `fora_do_pages_dev`). Se a fila acabar, crie um tema novo do mesmo estilo e acrescente na fila.
+1. **Escolher o tema**: pegue o primeiro item da fila abaixo (os temas prioritários 29 a 34 vêm antes dos demais) que ainda não esteja em `paginas.json` (nem em `fora_do_pages_dev`). Se a fila acabar, crie um tema novo do mesmo estilo e acrescente na fila.
 2. **Achar a página certa do site** para o único link do guia: abra `https://erppro.com.br/sitemap_index.xml` no navegador e escolha a página do erppro.com.br que é dona do assunto. Se não houver uma específica, use `https://erppro.com.br/`. Nunca invente URL.
 3. **Escrever o guia** em `site/<slug>/index.html`, copiando a estrutura e o CSS de `site/crediario-proprio/index.html`:
    - `<title>`, meta description, `<link rel="canonical" href="https://erppro.pages.dev/<slug>/">`, autor "Adriano Fernandes"
@@ -30,6 +30,7 @@ Dono: Adriano Fernandes (ERPPro). Responda a ele em português, direto, tom leve
 - Plano Master não é multi-lojas (filiais só no Elite). CRM só no Master e Elite. O PDV a divulgar é o PDV2.
 - O tema "estoque por grade" está na AWS até ~maio/2027 — não repetir aqui enquanto estiver lá.
 - Uma página por tema; nada de páginas rasas ou repetidas só para link.
+- **Palavras-chave prioritárias (pedido do Adriano, 24/12/2026): "sistema para lojas" e "sistema para loja de roupas".** Os temas 29 a 34 da fila vêm primeiro e trabalham essas duas. Nos guias de loja de roupas, o link vai para `https://erppro.com.br/sistema-para-lojas-de-roupas/` com o texto "sistema para loja de roupas"; nos de "sistema para lojas", o link vai para `https://erppro.com.br/` com o texto "sistema para lojas". Use a palavra-chave no title, no H1 ou em um H2, e de forma natural no texto. Nos guias de roupa, não fazer guia de estoque por grade (está na AWS).
 
 ## Como publicar na Cloudflare (pelo Chrome)
 
@@ -70,3 +71,12 @@ Dono: Adriano Fernandes (ERPPro). Responda a ele em português, direto, tom leve
 26. Gestão de loja de celular: assistência técnica, acessórios e caixa
 27. Tabela de preços para atacado e varejo: preço certo para cada cliente
 28. Gestão de ótica: armações, lentes sob pedido e caixa
+
+### Prioritários: "sistema para loja de roupas" e "sistema para lojas" (publicar antes de criar temas novos)
+
+29. Liquidação de fim de coleção na loja de roupas: queimar estoque sem queimar a margem (roupas)
+30. Como escolher um sistema para lojas: checklist antes de contratar (lojas)
+31. Gestão de loja de roupas: coleção, vitrine e giro do estoque (roupas)
+32. Abrir uma loja do zero: o que organizar antes da primeira venda (lojas)
+33. Loja de roupas no Instagram e no WhatsApp: vender online sem bagunçar o estoque (roupas)
+34. Sistema para lojas na nuvem: o que muda no dia a dia do caixa e do estoque (lojas)
