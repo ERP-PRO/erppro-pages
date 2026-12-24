@@ -69,3 +69,4 @@ Dono: Adriano Fernandes (ERPPro). Responda a ele em português, direto, tom leve
 25. Trocas e devoluções na loja: como organizar o pós-Natal
 26. Gestão de loja de celular: assistência técnica, acessórios e caixa
 27. Tabela de preços para atacado e varejo: preço certo para cada cliente
+28. Gestão de ótica: armações, lentes sob pedido e caixa

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestão de ótica: armações, lentes e caixa organizados do balcão à entrega | ERPPro</title>
+<meta name="description" content="Guia prático de gestão de ótica: estoque de armações, pedidos de lentes com prazo de laboratório, sinal e saldo no caixa, crediário e pós-venda. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/gestao-otica/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gestão de ótica: armações, lentes e caixa organizados do balcão à entrega">
+<meta property="og:description" content="Como organizar armações, lentes sob pedido, caixa e crediário numa ótica, sem perder peça, prazo nem cliente.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Gestão de ótica: armações, lentes e caixa organizados do balcão à entrega",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-24",
+      "author": {
+        "@type": "Person",
+        "name": "Adriano Fernandes"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ERPPro",
+        "url": "https://erppro.com.br/"
+      },
+      "about": [
+        "sistema para ótica",
+        "gestão de ótica",
+        "estoque de armações",
+        "venda de lentes",
+        "crediário em ótica"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como controlar o estoque de armações numa ótica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cadastre cada armação com marca, modelo, cor e tamanho, e coloque etiqueta com código de barras em todas as peças. Assim a venda baixa o item certo, o inventário vira leitura de código e você enxerga o que está parado no expositor há meses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como organizar a venda de lentes que dependem do laboratório?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Registre a venda no balcão com a receita do cliente anexada ao pedido, combine prazo de entrega por escrito e acompanhe cada pedido em uma lista com status: enviado ao laboratório, recebido, conferido e entregue. O cliente só sai da lista quando retira os óculos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vale a pena vender óculos parcelado no crediário da ótica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pode valer, desde que haja regra: limite por cliente, entrada mínima, parcelas que caibam no orçamento e cobrança organizada antes e depois do vencimento. Sem essas regras, o crediário vira inadimplência e aperta o caixa."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .tabela{overflow-x:auto}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Segmentos</span>
+    <h1>Gestão de ótica: armações, lentes e caixa organizados do balcão à entrega</h1>
+    <p>Ótica é um varejo diferente: a armação fica no expositor, a lente depende do laboratório, o cliente paga um sinal hoje e volta daqui a alguns dias para retirar. Cada venda tem várias etapas, e é em cada uma delas que se perde peça, prazo ou dinheiro. Veja como organizar a loja de ponta a ponta.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>O que torna a gestão de uma ótica tão particular</h2>
+  <p>Numa loja comum, a venda começa e termina no caixa. Na ótica, a venda de óculos de grau é quase um pequeno projeto: escolha da armação, receita, escolha da lente, medidas, pedido ao laboratório, montagem, conferência e entrega. No meio disso, convivem produtos de giro rápido, como estojos, flanelas e líquidos de limpeza, e peças de valor alto, que ficam meses no expositor. Os problemas mais comuns aparecem sempre nos mesmos pontos:</p>
+  <div class="grid">
+    <div class="card"><h3>🕶️ Armação que some</h3><p>Peça pequena, cara e exposta. Sem etiqueta e sem contagem, a diferença só aparece no fim do ano.</p></div>
+    <div class="card"><h3>⏳ Óculos atrasado</h3><p>O pedido foi para o laboratório, ninguém anotou o prazo e o cliente liga perguntando antes da loja saber.</p></div>
+    <div class="card"><h3>💸 Sinal sem dono</h3><p>O cliente pagou uma parte na encomenda e, na retirada, ninguém sabe ao certo quanto falta receber.</p></div>
+  </div>
+  <p>A boa notícia é que todos esses problemas têm a mesma raiz: informação espalhada em caderno, papel de pedido e memória da equipe. Quando cada etapa passa a ter um registro único, a ótica ganha controle sem ficar burocrática.</p>
+
+  <h2>Estoque de armações e óculos de sol: cada peça com identidade</h2>
+  <p>O estoque da ótica é feito de muitos itens parecidos e de pouca quantidade. Duas armações do mesmo modelo podem ter cores e tamanhos diferentes, e o cliente quer exatamente aquela. Por isso, o cadastro precisa ser detalhado desde o início:</p>
+  <ul>
+    <li><strong>Cadastre por modelo, cor e tamanho.</strong> Cada combinação é um item, com custo, preço e quantidade próprios. Descrições genéricas como "armação preta" não servem para conferência.</li>
+    <li><strong>Etiquete tudo.</strong> Etiqueta com código de barras em todas as peças, inclusive nas de mostruário. A venda passa a baixar o item certo, e a contagem deixa de depender de olho.</li>
+    <li><strong>Defina estoque mínimo para o que gira.</strong> Estojos, flanelas, cordões, sprays de limpeza e lentes de contato de uso frequente não podem faltar. Um mínimo por item avisa a hora de comprar.</li>
+    <li><strong>Conte por partes.</strong> Em vez de fechar a loja para um balanço, conte um expositor ou uma marca por semana. Em poucos meses, o estoque inteiro foi conferido e as diferenças aparecem cedo.</li>
+    <li><strong>Olhe o que está parado.</strong> Armação que não vende há seis meses é dinheiro preso. Vale reposicionar no expositor, montar uma ação de preço ou negociar troca com o fornecedor.</li>
+  </ul>
+
+  <h2>Lentes sob pedido: do balcão ao laboratório sem perder o prazo</h2>
+  <p>A lente de grau quase sempre é feita sob medida. Isso significa que a venda acontece hoje, mas o produto só existe daqui a alguns dias. O segredo é tratar cada pedido como uma ficha com dono, prazo e status:</p>
+  <ol class="passos">
+    <li><strong>Registre a venda completa no balcão.</strong> Armação escolhida, tipo de lente, tratamentos, valor total, sinal pago e data prometida. A receita do cliente fica anexada ao pedido, para quem montar os óculos conferir.</li>
+    <li><strong>Envie ao laboratório e anote a data.</strong> O prazo prometido ao cliente deve ter folga em relação ao prazo do laboratório, para cobrir imprevistos.</li>
+    <li><strong>Confira na chegada.</strong> Antes de avisar o cliente, confira se a lente veio de acordo com o pedido. Problema descoberto na loja é retrabalho; descoberto pelo cliente é reclamação.</li>
+    <li><strong>Avise e entregue.</strong> Mensagem para o cliente avisando que os óculos estão prontos, ajuste na retirada e baixa do pedido só quando o saldo estiver pago.</li>
+  </ol>
+  <div class="destaque">💡 Uma vez por dia, alguém da equipe olha a lista de pedidos em aberto e procura três coisas: o que vence amanhã, o que já passou do prazo e o que chegou e ainda não foi avisado. São cinco minutos que evitam a maior parte das reclamações.</div>
+
+  <h2>Caixa da ótica: sinal, saldo e parcelamento</h2>
+  <p>Como a venda de óculos de grau costuma ter um pagamento na encomenda e outro na retirada, o caixa da ótica precisa de disciplina. Algumas regras simples ajudam muito:</p>
+  <div class="tabela"><table>
+    <tr><th>Situação</th><th>Como registrar</th></tr>
+    <tr><td>Cliente paga sinal na encomenda</td><td>Lance o valor recebido ligado ao pedido, com a forma de pagamento. Nada de "vale" escrito à mão.</td></tr>
+    <tr><td>Cliente retira e paga o restante</td><td>Receba o saldo no mesmo pedido. O sistema mostra quanto já foi pago e quanto falta.</td></tr>
+    <tr><td>Venda parcelada no crediário da loja</td><td>Só com limite aprovado para o cliente, entrada combinada e carnê com as datas de vencimento.</td></tr>
+    <tr><td>Venda de balcão (estojo, líquido, óculos de sol)</td><td>Venda normal no caixa, com leitura do código de barras e nota fiscal.</td></tr>
+  </table></div>
+  <p>No fechamento do dia, confira o que entrou em cada forma de pagamento e separe o que é sinal de pedido do que é venda concluída. Assim você sabe quanto já está comprometido com entregas futuras e não confunde dinheiro de encomenda com sobra de caixa.</p>
+  <p>Sobre o crediário: ele é um atrativo forte em ótica, porque óculos é uma compra de valor mais alto e muitas vezes necessária. Mas ele só funciona com limite por cliente, parcelas compatíveis com a renda e uma rotina de cobrança que lembre antes do vencimento, com educação, em vez de só correr atrás depois do atraso.</p>
+
+  <h2>Pós-venda e cliente que volta</h2>
+  <p>O cliente de ótica volta naturalmente: para ajuste, para trocar plaquetas, para uma nova receita depois de um tempo, para os óculos de sol do verão. Quem organiza esse relacionamento vende mais sem gastar com anúncio.</p>
+  <ul>
+    <li><strong>Mantenha o cadastro do cliente completo,</strong> com telefone e histórico de compras. É o que permite atender bem quando ele volta e saber o que já comprou.</li>
+    <li><strong>Trate trocas com regra clara.</strong> Óculos de sol e acessórios podem ter troca combinada; lentes feitas sob medida normalmente seguem outra política. Deixe isso por escrito no momento da venda.</li>
+    <li><strong>Acompanhe os números da semana:</strong> vendas por vendedor, ticket médio, pedidos atrasados e itens parados no expositor. Com esses quatro, você sabe onde agir.</li>
+  </ul>
+  <p>Com estoque etiquetado, pedidos com prazo e caixa separado entre sinal e venda concluída, a ótica deixa de viver de improviso e passa a ter previsibilidade, o que vale tanto para uma loja só quanto para quem está pensando em crescer.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Como controlar o estoque de armações numa ótica?</summary><p>Cadastre cada armação com marca, modelo, cor e tamanho, e coloque etiqueta com código de barras em todas as peças. Assim a venda baixa o item certo, o inventário vira leitura de código e você enxerga o que está parado no expositor há meses.</p></details>
+  <details><summary>Como organizar a venda de lentes que dependem do laboratório?</summary><p>Registre a venda no balcão com a receita do cliente anexada ao pedido, combine prazo de entrega por escrito e acompanhe cada pedido em uma lista com status: enviado ao laboratório, recebido, conferido e entregue. O cliente só sai da lista quando retira os óculos.</p></details>
+  <details><summary>Vale a pena vender óculos parcelado no crediário da ótica?</summary><p>Pode valer, desde que haja regra: limite por cliente, entrada mínima, parcelas que caibam no orçamento e cobrança organizada antes e depois do vencimento. Sem essas regras, o crediário vira inadimplência e aperta o caixa.</p></details>
+
+  <div class="cta">
+    <h3 style="margin-top:0;font-size:1.5rem;color:var(--azul-escuro)">Ótica com caixa, estoque e nota no mesmo lugar</h3>
+    <p>No ERPPro, o Caixa Ágil busca o produto por nome, leitor de código de barras ou foto e continua vendendo mesmo sem internet. Você controla o estoque com mínimo por item e inventário, imprime etiquetas pelo Centro de Etiquetas e emite NFC-e no caixa, além de NF-e. O crediário tem limite, parcelas e carnê, com régua de cobrança automática no WhatsApp, e as trocas geram vale-troca ou crédito para o cliente. O Painel do Dono mostra no celular as vendas do dia e os alertas da loja.</p>
+    <a href="https://erppro.com.br/sistema-para-otica/">Conheça o sistema para ótica do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de gestão de ótica</footer>
+</body>
+</html>
