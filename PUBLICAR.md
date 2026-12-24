@@ -17,7 +17,7 @@ Dono: Adriano Fernandes (ERPPro). Responda a ele em português, direto, tom leve
 4. **Registrar** o guia em `paginas.json` (`slug`, `titulo`, `resumo`, `icone`, `palavra_chave`, `link_site`, `publicado_em` = data de hoje).
 5. **Montar**: `python3 scripts/build.py` (atualiza a capa, `sitemap.xml`, `robots.txt` e gera `dist/site.zip.b64`). A pasta `dist/` não vai para o git.
 6. **Salvar no GitHub**: commit e push na branch `main`.
-7. **Publicar pela Cloudflare** no Chrome do Adriano (veja abaixo).
+7. **Publicar na Cloudflare**: é automático. O push na `main` dispara o GitHub Action `.github/workflows/publicar-cloudflare.yml`, que envia a pasta `site/` inteira para a produção do projeto `erppro`. Confira o resultado com `gh api "repos/ERP-PRO/erppro-pages/actions/runs?branch=main&per_page=3"` (espere `status: completed` e `conclusion: success`). Se o Action falhar (por exemplo, token ausente ou vencido), avise o Adriano com o erro e, se houver Chrome disponível, use a publicação manual abaixo.
 8. **Conferir**: abra `https://erppro.pages.dev/<slug>/` e a capa; confira que o guia novo e os antigos estão no ar.
 9. **Avisar o Adriano** com uma mensagem curta: tema publicado, link, e o H1/H2 usados.
 
@@ -32,7 +32,7 @@ Dono: Adriano Fernandes (ERPPro). Responda a ele em português, direto, tom leve
 - Uma página por tema; nada de páginas rasas ou repetidas só para link.
 - **Palavras-chave prioritárias (pedido do Adriano, 24/12/2026): "sistema para lojas" e "sistema para loja de roupas".** Os temas 29 a 34 da fila vêm primeiro e trabalham essas duas. Nos guias de loja de roupas, o link vai para `https://erppro.com.br/sistema-para-lojas-de-roupas/` com o texto "sistema para loja de roupas"; nos de "sistema para lojas", o link vai para `https://erppro.com.br/` com o texto "sistema para lojas". Use a palavra-chave no title, no H1 ou em um H2, e de forma natural no texto. Nos guias de roupa, não fazer guia de estoque por grade (está na AWS).
 
-## Como publicar na Cloudflare (pelo Chrome)
+## Publicação manual na Cloudflare (pelo Chrome) — só se o Action falhar
 
 1. Abra `https://dash.cloudflare.com/c2e97dc83482766e8062c5feaea4bb81/pages/view/erppro/deployments/new`.
 2. Se pedir login: **pare**, não digite senha, e avise o Adriano que precisa entrar na Cloudflare. Publique na próxima rodada.

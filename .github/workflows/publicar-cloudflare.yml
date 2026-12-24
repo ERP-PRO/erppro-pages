@@ -1,0 +1,51 @@
+# Publica a pasta site/ inteira no Cloudflare Pages (projeto "erppro", produção)
+# a cada push na main que mexa no site, ou manualmente pela aba Actions.
+# Precisa do secret CLOUDFLARE_API_TOKEN (token com permissão "Cloudflare Pages: Edit").
+name: Publicar no Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "paginas.json"
+      - "scripts/build.py"
+      - ".github/workflows/publicar-cloudflare.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: cloudflare-pages-erppro
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Montar o site (capa, sitemap, robots)
+        run: python3 scripts/build.py
+
+      - name: Conferir que todos os guias têm conteúdo
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          d = json.load(open("paginas.json", encoding="utf-8"))
+          ruins = [g["slug"] for g in d["guias"]
+                   if not os.path.isfile(f"site/{g['slug']}/index.html")
+                   or os.path.getsize(f"site/{g['slug']}/index.html") < 2000]
+          if ruins:
+              sys.exit(f"Guias faltando ou vazios: {ruins}")
+          print(f"OK: {len(d['guias'])} guias prontos")
+          PY
+
+      - name: Enviar para o Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: c2e97dc83482766e8062c5feaea4bb81
+          command: pages deploy site --project-name=erppro --branch=main --commit-dirty=true
