@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liquidação de fim de coleção na loja de roupas: guia com sistema para loja de roupas | ERPPro</title>
+<meta name="description" content="Como planejar a liquidação de fim de coleção na loja de roupas: escolher as peças, definir descontos por faixa, proteger a margem e acompanhar o resultado no sistema para loja de roupas. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/liquidacao-fim-de-colecao-loja-de-roupas/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Liquidação de fim de coleção na loja de roupas: queimar estoque sem queimar a margem">
+<meta property="og:description" content="Peças certas, desconto por faixa, piso de margem e acompanhamento diário para liquidar a coleção sem prejuízo.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Liquidação de fim de coleção na loja de roupas: queimar estoque sem queimar a margem",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-24",
+      "author": {"@type": "Person", "name": "Adriano Fernandes"},
+      "publisher": {"@type": "Organization", "name": "ERPPro", "url": "https://erppro.com.br/"},
+      "about": ["liquidação de fim de coleção", "loja de roupas", "margem de lucro", "sistema para loja de roupas"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Quando começar a liquidação de fim de coleção?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Quando a coleção nova estiver chegando e as vendas das peças antigas começarem a cair. Começar cedo, com desconto menor, costuma render mais do que esperar e liquidar tudo de uma vez com desconto alto."}},
+        {"@type": "Question", "name": "Qual desconto dar na liquidação?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Não existe um número único. O ideal é separar as peças em faixas pelo giro e pela margem, começar com desconto moderado e aumentar só nas peças que não saem, sempre respeitando um piso mínimo acima do custo."}},
+        {"@type": "Question", "name": "Como o sistema ajuda na liquidação da loja de roupas?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Um sistema para loja de roupas mostra o giro por peça e variação, permite criar uma lista de preços de liquidação com data de início e fim e avisa quando uma venda fica abaixo da margem mínima."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Moda e vestuário</span>
+    <h1>Liquidação de fim de coleção na loja de roupas: queimar estoque sem queimar a margem</h1>
+    <p>Toda coleção deixa sobra na arara. A liquidação transforma essa sobra em dinheiro para comprar a próxima, mas, feita no impulso, vira só desconto. Este guia mostra como planejar, executar e medir uma liquidação que libera espaço e ainda dá lucro.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <p>Na moda, a peça tem prazo de validade comercial. Quando a estação muda e a coleção nova chega, o que ficou parado passa a ocupar espaço, prender dinheiro e esconder as novidades. A liquidação existe para resolver isso. O problema é que muita loja decide o desconto na véspera, aplica o mesmo percentual em tudo e só descobre no fim do mês que vendeu bastante e ganhou pouco.</p>
+  <p>Uma boa liquidação tem três objetivos ao mesmo tempo: <strong>girar o estoque antigo</strong>, <strong>gerar caixa para a próxima compra</strong> e <strong>trazer cliente para a loja</strong>, que muitas vezes leva junto uma peça nova a preço cheio. Para acertar os três, a decisão precisa nascer dos números da própria loja.</p>
+
+  <div class="grid">
+    <div class="card"><h3>📦 Espaço na arara</h3><p>Peça antiga saindo abre lugar para a coleção nova aparecer bem na vitrine.</p></div>
+    <div class="card"><h3>💰 Caixa para comprar</h3><p>Estoque parado é dinheiro parado. Liquidar devolve capital para a próxima coleção.</p></div>
+    <div class="card"><h3>🛍️ Movimento na loja</h3><p>Cliente que vem pela liquidação conhece as novidades e volta a comprar.</p></div>
+  </div>
+
+  <h2>Escolher o que entra na liquidação: giro, idade e margem</h2>
+  <p>Nem tudo o que sobrou precisa de desconto. Antes de remarcar, separe as peças com base em três perguntas simples:</p>
+  <ul>
+    <li><strong>Quanto tempo a peça está na loja?</strong> Peça que chegou há poucas semanas ainda pode vender a preço cheio. A que está desde o começo da estação é candidata forte.</li>
+    <li><strong>Como está o giro?</strong> Olhe a venda das últimas semanas. Modelo que vende bem em alguns tamanhos e encalha em outros pede desconto só no que sobrou, não no modelo inteiro.</li>
+    <li><strong>Quanto de margem a peça tem?</strong> Peça com margem alta aguenta desconto maior. Peça que já foi comprada cara aguenta pouco.</li>
+  </ul>
+  <p>A curva ABC ajuda muito nessa triagem: as peças A são as que mais faturam e, em geral, nem precisam entrar na liquidação. As C são as que ocupam arara e pouco vendem, e costumam ser o centro da ação. Faça essa lista com calma, uma ou duas semanas antes da data.</p>
+
+  <h2>Desconto por faixa: o jeito de proteger a margem</h2>
+  <p>Em vez de "tudo com o mesmo desconto", trabalhe com faixas. Cada grupo de peças recebe um percentual de acordo com o giro e a margem. Um exemplo de organização:</p>
+  <table>
+    <tr><th>Faixa</th><th>Que peças entram</th><th>Como tratar</th></tr>
+    <tr><td>Faixa 1 · desconto leve</td><td>Peças com giro razoável, mas já perto do fim da estação</td><td>Desconto pequeno, só para acelerar a saída</td></tr>
+    <tr><td>Faixa 2 · desconto médio</td><td>Peças paradas há algumas semanas, com margem boa</td><td>Desconto maior, com destaque na arara</td></tr>
+    <tr><td>Faixa 3 · desconto forte</td><td>Sobras de tamanhos, cores que não saíram, peças muito antigas</td><td>Desconto alto, sempre acima do piso de custo</td></tr>
+  </table>
+  <div class="destaque"><strong>Defina o piso antes de começar:</strong> escolha qual é a margem mínima que a loja aceita em cada faixa. Abaixo disso, a peça não sai com desconto maior, nem por pedido no balcão. Sem piso, a liquidação vira negociação peça a peça e a margem some.</div>
+  <p>Outra boa prática é escalonar no tempo: começar com desconto moderado e aumentar só nas peças que continuarem paradas depois de alguns dias. Assim você não entrega desconto alto para quem compraria com desconto menor.</p>
+
+  <h2>Passo a passo para executar a liquidação</h2>
+  <ol class="passos">
+    <li><strong>Feche a lista de peças e faixas.</strong> Use o giro, a idade e a margem para decidir quem entra e em qual faixa.</li>
+    <li><strong>Crie uma tabela de preços de liquidação com início e fim.</strong> O preço promocional entra sozinho no dia certo e volta ao normal quando a ação acaba, sem remarcar produto por produto.</li>
+    <li><strong>Atualize as etiquetas.</strong> Reimprima as etiquetas com o preço da liquidação puxado da tabela, para não haver diferença entre a arara e o caixa.</li>
+    <li><strong>Organize a loja.</strong> Separe a área da liquidação e deixe a coleção nova na entrada e na vitrine. Quem vem pela promoção passa pelas novidades.</li>
+    <li><strong>Combine as regras com a equipe.</strong> Até quanto o vendedor pode dar de desconto extra, como ficam trocas de peças liquidadas e como a comissão é calculada.</li>
+    <li><strong>Avise os clientes.</strong> Mande a novidade para quem já comprou na loja, pelo WhatsApp, com fotos das peças e o período da ação.</li>
+    <li><strong>Acompanhe todo dia.</strong> Veja o que vendeu, a margem real das vendas e quais peças continuam paradas para a próxima etapa de desconto.</li>
+  </ol>
+
+  <h2>Como medir se a liquidação deu certo</h2>
+  <p>Faturamento alto não basta. Ao fim da ação, compare estes pontos:</p>
+  <table>
+    <tr><th>Indicador</th><th>O que mostra</th><th>Sinal de alerta</th></tr>
+    <tr><td>Peças liquidadas vendidas</td><td>Quanto da sobra virou dinheiro</td><td>Arara de liquidação quase cheia no fim</td></tr>
+    <tr><td>Margem das vendas com desconto</td><td>Se o lucro foi preservado</td><td>Muitas vendas abaixo do piso</td></tr>
+    <tr><td>Peças novas vendidas no período</td><td>Se a ação puxou venda a preço cheio</td><td>Coleção nova parada durante a liquidação</td></tr>
+    <tr><td>Desconto extra no balcão</td><td>Quanto a equipe deu além da tabela</td><td>Descontos sem padrão por vendedor</td></tr>
+  </table>
+  <p>Guarde esse resultado. Ele mostra quais modelos, cores e tamanhos sobraram e serve de guia para a compra da próxima coleção: o melhor jeito de liquidar menos é comprar melhor.</p>
+
+  <h2>Planilha ou sistema para loja de roupas?</h2>
+  <p>Dá para fazer uma liquidação pequena com planilha e etiqueta manual. Mas, com dezenas de modelos e variações, o trabalho cresce rápido: remarcar peça por peça, lembrar de voltar o preço depois, conferir margem de cada venda e descobrir no fim o que realmente saiu. Um <strong>sistema para loja de roupas</strong> junta essas etapas: mostra o giro e a curva ABC, aplica a tabela de preços da liquidação nas datas certas, imprime as etiquetas com o preço novo e avisa no caixa quando uma venda fica abaixo da margem mínima.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Quando começar a liquidação de fim de coleção?</summary><p>Quando a coleção nova estiver chegando e as peças antigas começarem a vender menos. Começar cedo, com desconto menor, costuma render mais do que esperar e liquidar tudo de uma vez com desconto alto.</p></details>
+  <details><summary>Qual desconto dar na liquidação?</summary><p>Não existe um número único. Separe as peças em faixas pelo giro e pela margem, comece com desconto moderado e aumente só no que não sai, sempre acima de um piso mínimo sobre o custo.</p></details>
+  <details><summary>Como o sistema ajuda na liquidação da loja de roupas?</summary><p>Ele mostra o giro por peça e variação, permite criar uma lista de preços de liquidação com início e fim e avisa quando uma venda passa abaixo da margem mínima definida pela loja.</p></details>
+
+  <div class="cta">
+    <h2 style="margin-top:0">Liquidação com preço certo e margem protegida</h2>
+    <p>O ERPPro tem tabela de preços com data de início e fim, piso de margem, curva ABC, giro por variação e etiquetas com o preço da tabela, tudo integrado ao PDV.</p>
+    <a href="https://erppro.com.br/sistema-para-lojas-de-roupas/">Conheça o sistema para loja de roupas do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de liquidação de fim de coleção para lojas de roupas</footer>
+</body>
+</html>
