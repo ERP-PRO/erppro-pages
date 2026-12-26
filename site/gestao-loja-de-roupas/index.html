@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestão de loja de roupas: coleção, vitrine e giro do estoque com sistema para loja de roupas | ERPPro</title>
+<meta name="description" content="Guia prático de gestão de loja de roupas: planejar a compra da coleção, receber e etiquetar rápido, montar vitrine que vende e acompanhar o giro do estoque no sistema para loja de roupas. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/gestao-loja-de-roupas/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gestão de loja de roupas: coleção, vitrine e giro do estoque">
+<meta property="og:description" content="Compra da coleção com base nos números, peça nova na arara no mesmo dia, vitrine medida pela venda e giro acompanhado toda semana.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Gestão de loja de roupas: coleção, vitrine e giro do estoque",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-26",
+      "author": {"@type": "Person", "name": "Adriano Fernandes"},
+      "publisher": {"@type": "Organization", "name": "ERPPro", "url": "https://erppro.com.br/"},
+      "about": ["gestão de loja de roupas", "coleção", "vitrine", "giro de estoque", "sistema para loja de roupas"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Como saber quanto comprar da próxima coleção?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Comece pelo que a loja vendeu na mesma estação anterior: modelos, cores e tamanhos que saíram, o que sobrou e a margem de cada grupo. A compra nova repete e reforça o que girou, reduz o que encalhou e reserva uma parte pequena para apostas."}},
+        {"@type": "Question", "name": "De quanto em quanto tempo trocar a vitrine da loja de roupas?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Muitas lojas trocam a vitrine a cada uma ou duas semanas, ou sempre que chega uma remessa nova. O mais importante é medir: se as peças expostas não vendem mais do que o restante da loja, a vitrine precisa mudar antes do prazo."}},
+        {"@type": "Question", "name": "O que é giro do estoque na loja de roupas?",
+         "acceptedAnswer": {"@type": "Answer", "text": "É a velocidade com que as peças compradas viram venda. Na moda, vale olhar o giro por modelo e por variação de tamanho e cor, porque um mesmo modelo pode vender bem no M e encalhar no PP. Um sistema para loja de roupas mostra esse giro sem precisar de planilha."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Moda e vestuário</span>
+    <h1>Gestão de loja de roupas: coleção, vitrine e giro do estoque</h1>
+    <p>Loja de roupas vive de ciclos: a coleção chega, ganha a vitrine, vende (ou não) e dá lugar à próxima. Quem acerta esse ciclo compra melhor, sobra menos e ganha mais por peça. Este guia mostra como organizar cada etapa com rotina simples e números da própria loja.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <p>Em quase todo segmento do varejo, o produto que não vendeu hoje ainda pode vender no mês que vem. Na moda, não é bem assim. A peça tem estação, tendência e cor do momento. Por isso, a gestão de uma loja de roupas depende menos de "ter de tudo" e mais de <strong>comprar na medida, expor no momento certo e perceber cedo o que está parado</strong>.</p>
+  <p>O dono que faz isso de cabeça até consegue, enquanto a loja é pequena. Mas basta crescer o número de modelos, entrar uma segunda vendedora ou abrir um canal online para a memória falhar. A boa notícia é que o ciclo da coleção pode ser organizado em quatro etapas, cada uma com uma pergunta clara.</p>
+
+  <div class="grid">
+    <div class="card"><h3>🧵 Coleção</h3><p>O que comprar, em que quantidade e em quais tamanhos e cores?</p></div>
+    <div class="card"><h3>🏷️ Recebimento</h3><p>Quanto tempo a peça leva do fornecedor até a arara?</p></div>
+    <div class="card"><h3>🪟 Vitrine</h3><p>As peças expostas estão vendendo mais que o resto da loja?</p></div>
+    <div class="card"><h3>🔄 Giro</h3><p>O que está saindo, o que está parado e o que precisa de ação?</p></div>
+  </div>
+
+  <h2>Coleção: planejar a compra com os números da última estação</h2>
+  <p>A compra é a decisão que mais pesa no resultado da loja de roupas. Peça comprada errada vira estoque parado e, lá na frente, desconto. Peça que faltou vira venda perdida. Antes de ir ao fornecedor ou receber o representante, separe meia hora para olhar o que aconteceu na mesma estação do ano anterior:</p>
+  <ul>
+    <li><strong>O que vendeu bem:</strong> modelos, categorias e cores que acabaram antes do fim da estação.</li>
+    <li><strong>O que sobrou:</strong> peças que precisaram de desconto forte para sair, ou que ainda estão na loja.</li>
+    <li><strong>Quais tamanhos giraram:</strong> é comum o mesmo modelo esgotar no M e no G e sobrar no PP e no GG. Essa informação muda a proporção da próxima compra.</li>
+    <li><strong>Qual margem cada grupo deu:</strong> categoria que vende muito com margem baixa pede outra estratégia do que a que vende pouco com margem alta.</li>
+  </ul>
+  <p>Com isso em mãos, uma divisão prática do orçamento ajuda a não exagerar: a maior parte vai para os <strong>básicos e campeões de venda</strong>, que a loja já sabe que giram; uma parte menor vai para <strong>novidades dentro do estilo da sua cliente</strong>; e uma fatia pequena fica para <strong>apostas</strong>. Também vale guardar parte do dinheiro para reposição no meio da estação, em vez de comprar tudo de uma vez.</p>
+  <div class="destaque"><strong>Dica:</strong> cadastre o fornecedor ligado à marca e à coleção. Na hora de comparar estações, você enxerga qual fornecedor entregou peças que giraram e qual deixou sobra.</div>
+
+  <h2>Do fornecedor à arara: receber, etiquetar e expor no mesmo dia</h2>
+  <p>Peça nova parada no estoque dos fundos não vende. Em muitas lojas, a mercadoria chega, fica dias na caixa esperando alguém digitar a nota e só então ganha etiqueta. Nesse tempo, a cliente passou, não viu novidade e foi embora. Uma rotina de recebimento enxuta resolve:</p>
+  <ol class="passos">
+    <li><strong>Confira a mercadoria com a nota.</strong> Quantidade, modelo, tamanho e cor. Divergência anotada na hora vira conversa com o fornecedor, não prejuízo.</li>
+    <li><strong>Dê entrada pelo XML da nota.</strong> Os itens entram no estoque sem digitar produto por produto, já separados por variação.</li>
+    <li><strong>Imprima as etiquetas.</strong> Cada peça com modelo, tamanho, cor, preço e código de barras, com o preço vindo da tabela de preços da loja.</li>
+    <li><strong>Leve direto para a arara e para a vitrine.</strong> O que chegou de manhã já pode estar exposto à tarde.</li>
+    <li><strong>Avise as clientes.</strong> Fotos das novidades pelo WhatsApp para quem compra aquele estilo costumam trazer gente à loja nos primeiros dias.</li>
+  </ol>
+  <p>Quanto mais curto esse caminho, mais tempo a peça passa à venda a preço cheio. Na moda, os primeiros dias de uma novidade são os de maior procura.</p>
+
+  <h2>Vitrine e exposição que vendem (e como saber se vendem)</h2>
+  <p>A vitrine é o anúncio mais barato da loja de roupas, mas só funciona se for tratada como ferramenta de venda, não como decoração. Algumas regras práticas:</p>
+  <ul>
+    <li><strong>Exponha o que você tem em quantidade.</strong> Não adianta colocar na vitrine uma peça que só tem um tamanho. A cliente entra, pede o dela e sai frustrada.</li>
+    <li><strong>Monte looks, não peças soltas.</strong> Calça, blusa e acessório juntos ajudam a vender mais de um item por atendimento.</li>
+    <li><strong>Novidade na frente, sobra no fundo.</strong> A entrada da loja é para a coleção nova; peças antigas ficam em área própria.</li>
+    <li><strong>Troque com frequência.</strong> Quem passa todo dia em frente à loja precisa ver algo diferente. Muitas lojas trocam a cada uma ou duas semanas ou a cada remessa nova.</li>
+  </ul>
+  <p>Para saber se a vitrine está funcionando, compare a venda das peças expostas com a do resto da loja na mesma semana. Se o que está na vitrine não vende mais, troque antes do prazo. A mesma lógica vale dentro do caixa: mostrar fotos das peças mais vendidas no PDV ajuda a vendedora a oferecer um item a mais no fechamento da compra.</p>
+
+  <h2>Giro do estoque: os indicadores que mostram o que está parado</h2>
+  <p>Giro é a velocidade com que o estoque comprado vira venda. Na loja de roupas, olhar só o total engana: a loja pode estar vendendo bem no geral e acumulando peças paradas em alguns modelos e tamanhos. Uma revisão semanal com quatro indicadores costuma bastar:</p>
+  <table>
+    <tr><th>Indicador</th><th>O que mostra</th><th>O que fazer</th></tr>
+    <tr><td>Giro por modelo e variação</td><td>Quais tamanhos e cores saem e quais encalham</td><td>Repor o que gira; mudar exposição do que não sai</td></tr>
+    <tr><td>Curva ABC</td><td>As peças que mais faturam (A) e as que pouco vendem (C)</td><td>Nunca deixar faltar A; vigiar e planejar a saída das C</td></tr>
+    <tr><td>Estoque mínimo atingido</td><td>Variações perto de acabar</td><td>Repor campeões no meio da estação, antes de perder venda</td></tr>
+    <tr><td>Margem por produto, categoria e fornecedor</td><td>Onde a loja realmente ganha dinheiro</td><td>Levar essa informação para a próxima compra</td></tr>
+  </table>
+  <p>O ponto mais importante é agir cedo. Peça que não vendeu nas primeiras semanas raramente melhora sozinha: muda de lugar, entra num look da vitrine, vai para a lista de clientes no WhatsApp. Se nada disso funcionar, ela já tem destino planejado para o fim da estação. E tudo o que você aprende aqui volta para a etapa da coleção, fechando o ciclo.</p>
+
+  <h2>Como um sistema para loja de roupas sustenta esse ciclo</h2>
+  <p>Coleção, recebimento, vitrine e giro dependem da mesma coisa: informação confiável sobre cada peça, por tamanho e cor. Fazer isso em caderno ou planilha é possível no começo, mas toma tempo e deixa brecha para erro. Um <strong>sistema para loja de roupas</strong> junta as etapas num só lugar: a entrada da nota pelo XML alimenta o estoque, as etiquetas saem com o preço da tabela, o PDV registra cada venda pela variação certa e os relatórios mostram giro, curva ABC e margem na hora de planejar a próxima compra.</p>
+  <p>Ele também ajuda na parte de gente da loja: metas por vendedora com acompanhamento e comissão, ficha da cliente com histórico de compras para indicar novidades certeiras e catálogo digital com pedido pelo WhatsApp para vender as peças novas também fora da loja.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Como saber quanto comprar da próxima coleção?</summary><p>Comece pelo que a loja vendeu na mesma estação anterior: modelos, cores e tamanhos que saíram, o que sobrou e a margem de cada grupo. A compra nova reforça o que girou, reduz o que encalhou e reserva uma parte pequena para apostas.</p></details>
+  <details><summary>De quanto em quanto tempo trocar a vitrine da loja de roupas?</summary><p>Muitas lojas trocam a cada uma ou duas semanas, ou sempre que chega remessa nova. O mais importante é medir: se as peças expostas não vendem mais do que o restante da loja, a vitrine precisa mudar antes do prazo.</p></details>
+  <details><summary>O que é giro do estoque na loja de roupas?</summary><p>É a velocidade com que as peças compradas viram venda. Vale olhar por modelo e por variação de tamanho e cor, porque um mesmo modelo pode vender bem no M e encalhar no PP. Um sistema para loja de roupas mostra esse giro sem planilha.</p></details>
+
+  <div class="cta">
+    <h2 style="margin-top:0">Coleção, vitrine e giro sob controle</h2>
+    <p>O ERPPro tem entrada de nota pelo XML, etiquetas por variação, PDV com fotos das peças mais vendidas, curva ABC, giro por variação, margem por fornecedor e metas de vendedor, tudo integrado.</p>
+    <a href="https://erppro.com.br/sistema-para-lojas-de-roupas/">Conheça o sistema para loja de roupas do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de gestão de loja de roupas</footer>
+</body>
+</html>
