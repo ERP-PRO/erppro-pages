@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comissão e metas de vendedores na loja de roupas | Sistema para loja de roupas | ERPPro</title>
+<meta name="description" content="Como montar comissão e metas de vendedores na loja de roupas: base de cálculo justa, meta por pessoa e por mês, acompanhamento semanal e campanhas para girar estoque, com apoio de um sistema para loja de roupas. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/comissao-e-metas-de-vendedores-loja-de-roupas/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Comissão e metas de vendedores na loja de roupas: como motivar a equipe sem perder margem">
+<meta property="og:description" content="Comissão sobre o que ficou na loja, metas individuais e acompanhamento semanal para a equipe vender mais sem dar desconto à toa.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Comissão e metas de vendedores na loja de roupas: como motivar a equipe sem perder margem",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-30",
+      "author": {
+        "@type": "Person",
+        "name": "Adriano Fernandes"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ERPPro",
+        "url": "https://erppro.com.br/"
+      },
+      "about": [
+        "comissão de vendedores",
+        "metas de vendas",
+        "loja de roupas",
+        "margem por vendedor",
+        "sistema para loja de roupas"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comissão de vendedor de loja de roupas deve ser sobre o valor bruto ou líquido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O mais seguro é calcular sobre o valor líquido, depois dos descontos e das trocas. Assim a vendedora ganha pelo que de fato ficou na loja, e desconto exagerado para fechar a venda deixa de ser vantagem para ela."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como definir a meta mensal de cada vendedora?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parta do histórico: quanto a loja vendeu no mesmo mês do ano anterior e quanto cada pessoa vendeu nos últimos meses. Ajuste pela data do calendário (liquidação, Dia das Mães, Natal) e pelas horas de cada uma na escala. Meta boa é desafiadora, mas possível."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que fazer com a venda que duas vendedoras atenderam juntas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Combine a regra antes e escreva: por exemplo, a venda fica com quem finalizou no caixa, ou é dividida meio a meio quando as duas atenderam de verdade. O importante é registrar a vendedora em toda venda e aplicar a mesma regra para todo mundo."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Moda e vestuário</span>
+    <h1>Comissão e metas de vendedores na loja de roupas: como motivar a equipe sem perder margem</h1>
+    <p>Uma boa equipe de vendas faz a loja de roupas crescer, mas comissão mal desenhada pode premiar desconto e gerar briga. Veja como montar comissão e metas simples, justas e fáceis de acompanhar.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <p>Em loja de roupas, a venda depende muito de quem atende. É a vendedora que sugere a calça para combinar com a blusa, que lembra que a cliente veste M nessa marca e que avisa quando chega a novidade. Por isso, a forma de pagar comissão e de cobrar metas mexe direto no faturamento, e também na margem.</p>
+  <p>O problema é que muita loja ainda faz essa conta no caderno ou na planilha do fim do mês, com base em anotações soltas. Aí aparecem as discussões ("essa venda foi minha"), os descontos dados só para bater a meta e a sensação de que a regra muda conforme o mês. Este guia mostra como montar um modelo simples, justo e fácil de acompanhar.</p>
+
+  <div class="grid">
+    <div class="card"><h3>🧾 Venda com dono</h3><p>Toda venda registrada com a vendedora que atendeu.</p></div>
+    <div class="card"><h3>💰 Comissão justa</h3><p>Calculada sobre o que ficou na loja, depois de descontos e trocas.</p></div>
+    <div class="card"><h3>🎯 Meta por mês</h3><p>Uma meta para cada pessoa, baseada no histórico e no calendário.</p></div>
+    <div class="card"><h3>📊 Acompanhamento</h3><p>Resultado visível durante o mês, não só no dia do pagamento.</p></div>
+  </div>
+
+  <h2>Por que comissão mal desenhada derruba a margem da loja de roupas</h2>
+  <p>Comissão é um incentivo, e incentivo funciona: a equipe faz exatamente o que a regra premia. Se a regra premia só o valor vendido, a vendedora tem motivo para dar desconto alto e fechar a venda a qualquer custo. Se a regra ignora as trocas, a peça vendida no tamanho errado conta como venda e depois volta para a arara. Os problemas mais comuns são:</p>
+  <ul>
+    <li><strong>Comissão sobre o bruto:</strong> a venda de R$ 300 com R$ 90 de desconto rende a mesma comissão que a venda de R$ 300 a preço cheio.</li>
+    <li><strong>Venda sem vendedora:</strong> no movimento do sábado, o caixa passa a venda sem informar quem atendeu e depois ninguém sabe de quem é.</li>
+    <li><strong>Regra de boca:</strong> cada mês alguém lembra de um combinado diferente, e a equipe perde a confiança no cálculo.</li>
+    <li><strong>Peça parada sem atenção:</strong> todo mundo vende a novidade, e o estoque da coleção passada continua lá.</li>
+  </ul>
+  <p>Um bom modelo resolve isso com poucas regras, escritas e iguais para todos, e com os números saindo do sistema, não da memória.</p>
+
+  <h2>Como montar a comissão: percentual, base de cálculo e regras claras</h2>
+  <p>Não existe um percentual certo para todas as lojas. Ele depende da margem da coleção, do salário fixo e do tipo de atendimento. Mais importante do que o número é a estrutura. Um roteiro que funciona:</p>
+  <ol class="passos">
+    <li><strong>Defina a base:</strong> comissão sobre o valor líquido da venda, já descontados os descontos concedidos e as devoluções do período.</li>
+    <li><strong>Defina o percentual:</strong> um percentual único é mais fácil de entender. Se quiser diferenciar, use no máximo duas faixas, por exemplo uma para peças em liquidação e outra para preço cheio.</li>
+    <li><strong>Combine a regra de venda dividida:</strong> quando duas pessoas atendem a mesma cliente, decida antes se a venda fica com quem finalizou ou se é dividida.</li>
+    <li><strong>Trate as trocas:</strong> troca de tamanho não gera nova comissão nem tira a comissão anterior; devolução com estorno tira.</li>
+    <li><strong>Escreva e assine:</strong> uma folha com as regras, que toda vendedora nova recebe no primeiro dia.</li>
+  </ol>
+  <div class="destaque"><strong>Dica:</strong> se a loja trabalha com venda condicional (malinha), a comissão deve contar só quando a malinha volta e o que ficou vira venda. Peça que saiu e voltou não é venda.</div>
+
+  <h2>Metas de vendas por vendedor e por mês</h2>
+  <p>Comissão premia o que já foi vendido; meta aponta para onde a loja quer chegar. Para a meta ser levada a sério, ela precisa ser individual, mensal e possível. Veja um caminho simples para definir:</p>
+  <table>
+    <tr><th>Passo</th><th>O que olhar</th><th>Exemplo de decisão</th></tr>
+    <tr><td>Meta da loja</td><td>Vendas do mesmo mês no ano anterior e tendência recente</td><td>Crescer um pouco sobre o mesmo mês do ano passado</td></tr>
+    <tr><td>Divisão por pessoa</td><td>Horas na escala e histórico de cada vendedora</td><td>Quem trabalha meio período recebe meta proporcional</td></tr>
+    <tr><td>Calendário</td><td>Datas fortes e fracas do mês</td><td>Meta maior no mês do Dia das Mães, menor em mês de pouco movimento</td></tr>
+    <tr><td>Prêmio</td><td>Quanto a loja pode pagar a mais</td><td>Bônus ao bater a meta, maior ao passar dela</td></tr>
+  </table>
+  <p>Além do valor vendido, vale acompanhar indicadores que mostram a qualidade do atendimento, como o ticket médio e a quantidade de peças por venda. Uma vendedora que sempre vende uma peça só tem espaço para crescer sugerindo combinações, e isso se ensina.</p>
+
+  <h2>Acompanhar o resultado durante o mês, não só no fechamento</h2>
+  <p>Meta que só aparece no dia 30 vira surpresa, boa ou ruim. O ideal é que a equipe veja o andamento toda semana. Uma rotina leve:</p>
+  <ul>
+    <li><strong>Toda segunda:</strong> o dono ou a gerente olha quanto cada vendedora já fez da meta e conversa rapidamente com quem está atrás.</li>
+    <li><strong>No meio do mês:</strong> se a loja inteira está abaixo, é hora de uma ação, como destacar uma peça na vitrine ou chamar clientes antigas para a novidade.</li>
+    <li><strong>No fechamento:</strong> conferir as vendas de cada pessoa, os descontos dados e as devoluções antes de pagar a comissão.</li>
+  </ul>
+  <p>Olhar o desconto por vendedora é especialmente útil. Se uma pessoa concede bem mais desconto que as outras para vender o mesmo valor, a conversa não é sobre vender mais, é sobre vender melhor. Ver quanto cada vendedora rendeu depois dos descontos deixa isso claro sem acusar ninguém.</p>
+
+  <h2>Campanhas para girar o estoque parado sem virar bagunça</h2>
+  <p>A comissão também pode ajudar a resolver um problema clássico da loja de roupas: a peça da coleção passada que ninguém lembra de oferecer. Algumas ideias que funcionam:</p>
+  <ul>
+    <li><strong>Peça da semana:</strong> um bônus fixo por unidade vendida de uma peça escolhida, com prazo de início e fim.</li>
+    <li><strong>Desafio de combinação:</strong> premiação para quem mais vender look completo (duas ou mais peças) na semana.</li>
+    <li><strong>Liquidação com regra própria:</strong> percentual diferente para peças remarcadas, definido antes da liquidação começar.</li>
+  </ul>
+  <p>O cuidado é não criar tantas regras que ninguém entenda o próprio cálculo. Uma campanha por vez, com começo e fim, é o suficiente.</p>
+
+  <h2>O que um sistema para loja de roupas precisa ter para comissão e metas</h2>
+  <p>Tudo isso fica muito mais simples quando os números saem do mesmo lugar onde a venda é feita. Um <strong>sistema para loja de roupas</strong> preparado para equipe de vendas pede a vendedora no momento da venda, guarda a comissão de cada uma no cadastro e permite lançar metas de vendas por vendedor e por mês. No relatório, o dono vê as vendas e a margem por vendedor, ou seja, quanto cada pessoa rendeu depois dos descontos, além de ticket médio e itens por venda no painel comercial.</p>
+  <p>Para quem também vende com sacoleiras, ajuda ter o acerto da remessa com a comissão calculada sobre o que foi vendido. Assim, a loja paga certo, a equipe confia na conta e o fim do mês deixa de ser dia de discussão.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Comissão de vendedor de loja de roupas deve ser sobre o valor bruto ou líquido?</summary><p>O mais seguro é calcular sobre o valor líquido, depois dos descontos e das trocas. Assim a vendedora ganha pelo que de fato ficou na loja, e desconto exagerado para fechar a venda deixa de ser vantagem para ela.</p></details>
+  <details><summary>Como definir a meta mensal de cada vendedora?</summary><p>Parta do histórico: quanto a loja vendeu no mesmo mês do ano anterior e quanto cada pessoa vendeu nos últimos meses. Ajuste pela data do calendário (liquidação, Dia das Mães, Natal) e pelas horas de cada uma na escala. Meta boa é desafiadora, mas possível.</p></details>
+  <details><summary>O que fazer com a venda que duas vendedoras atenderam juntas?</summary><p>Combine a regra antes e escreva: por exemplo, a venda fica com quem finalizou no caixa, ou é dividida meio a meio quando as duas atenderam de verdade. O importante é registrar a vendedora em toda venda e aplicar a mesma regra para todo mundo.</p></details>
+
+  <div class="cta">
+    <h2 style="margin-top:0">Comissão e metas saindo do próprio caixa</h2>
+    <p>No ERPPro, a vendedora é informada na venda, a comissão fica no cadastro, as metas são lançadas por vendedor e por mês e o relatório mostra quanto cada pessoa rendeu depois dos descontos.</p>
+    <a href="https://erppro.com.br/sistema-para-lojas-de-roupas/">Conheça o sistema para loja de roupas do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia de comissão e metas de vendedores para loja de roupas</footer>
+</body>
+</html>

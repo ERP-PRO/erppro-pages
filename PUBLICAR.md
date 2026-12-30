@@ -80,3 +80,7 @@ Dono: Adriano Fernandes (ERPPro). Responda a ele em português, direto, tom leve
 32. Abrir uma loja do zero: o que organizar antes da primeira venda (lojas)
 33. Loja de roupas no Instagram e no WhatsApp: vender online sem bagunçar o estoque (roupas)
 34. Sistema para lojas na nuvem: o que muda no dia a dia do caixa e do estoque (lojas)
+
+### Temas novos (criados depois que a fila acabou)
+
+35. Comissão e metas de vendedores na loja de roupas: motivar a equipe sem perder margem (roupas)
