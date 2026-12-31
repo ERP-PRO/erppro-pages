@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fechamento do ano na loja: balanço, estoque e planejamento | ERPPro</title>
+<meta name="description" content="Roteiro prático para fechar o ano na loja: contar e ajustar o estoque, conferir caixa e financeiro, ler os números do ano e planejar metas e compras. Por Adriano Fernandes, ERPPro.">
+<meta name="author" content="Adriano Fernandes">
+<link rel="canonical" href="https://erppro.pages.dev/fechamento-do-ano-na-loja/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Fechamento do ano na loja: balanço, estoque e planejamento para o ano novo">
+<meta property="og:description" content="Estoque contado, caixa conferido, números do ano lidos e metas de compra definidas antes de janeiro engrenar.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Fechamento do ano na loja: balanço, estoque e planejamento para o ano novo",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-31",
+      "author": {
+        "@type": "Person",
+        "name": "Adriano Fernandes"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ERPPro",
+        "url": "https://erppro.com.br/"
+      },
+      "about": [
+        "sistema para lojas",
+        "fechamento do ano",
+        "inventário de estoque",
+        "planejamento da loja"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Preciso fechar a loja para fazer o inventário de fim de ano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Dá para contar por setor nos dias de movimento mais fraco, começando pelos itens de maior valor, e deixar para o último dia só o que ainda faltar. O importante é registrar a contagem no sistema logo em seguida e ajustar o saldo com motivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais números do ano o dono da loja deve olhar primeiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Faturamento mês a mês, margem por categoria, ticket médio, os produtos que mais venderam e os que ficaram parados, e o resultado do financeiro: quanto entrou, quanto saiu e o que ainda está para receber e pagar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que levar para o contador no fechamento do ano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O inventário do estoque com quantidade e custo, as notas de entrada e saída do período e o resumo do financeiro. Combine o formato com o contador antes de dezembro acabar para não refazer nada em janeiro."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--azul:#0b4fd6;--azul-escuro:#08307f;--fundo:#f5f8ff;--texto:#1b2333;--suave:#5a6478;--borda:#dde5f5}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.65}
+  header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:64px 20px 56px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:.85rem;margin-bottom:16px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0 0 16px}
+  header p{font-size:1.1rem;opacity:.92;margin:0}
+  .autor{margin-top:20px;font-size:.9rem;opacity:.85}
+  main{padding:40px 20px 24px}
+  h2{font-size:1.5rem;color:var(--azul-escuro);margin:44px 0 12px}
+  h3{font-size:1.1rem;margin:0 0 6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:18px}
+  .card p{margin:0;color:var(--suave);font-size:.95rem}
+  .passos{counter-reset:p;list-style:none;padding:0}
+  .passos li{counter-increment:p;position:relative;padding:14px 14px 14px 58px;border-bottom:1px solid var(--borda)}
+  .passos li::before{content:counter(p);position:absolute;left:10px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  th,td{border:1px solid var(--borda);padding:10px;text-align:left;vertical-align:top}
+  th{background:var(--fundo)}
+  .destaque{background:#fff8e6;border-left:4px solid #f5a623;padding:14px 18px;border-radius:8px;margin:20px 0}
+  details{border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .cta{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:28px;text-align:center;margin:44px 0 12px}
+  .cta a{display:inline-block;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600}
+  footer{text-align:center;color:var(--suave);font-size:.85rem;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" style="color:#fff;opacity:.85;text-decoration:none;font-size:.9rem;display:block;margin-bottom:14px">← Conheça o ERPPro</a>
+    <span class="tag">Guia prático · Varejo</span>
+    <h1>Fechamento do ano na loja: balanço, estoque e planejamento para o ano novo</h1>
+    <p>Dezembro termina com a loja cansada, o estoque revirado e o caixa cheio de trocas do Natal. É justamente por isso que vale reservar alguns dias para fechar o ano com calma: contar o que sobrou, conferir o que entrou e saiu de dinheiro e decidir, com números na mão, como será o próximo ano. Este roteiro mostra o que fazer, em que ordem e o que não pode ficar para fevereiro.</p>
+    <p class="autor">Por Adriano Fernandes · ERPPro</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Por que fechar o ano antes de abrir o próximo</h2>
+  <p>Muita loja vira o ano no automático: o último cupom de 31 de dezembro e o primeiro de janeiro saem do mesmo caixa, e ninguém para para olhar o que aconteceu. O problema aparece meses depois, quando o estoque do sistema não bate com a prateleira, o contador pede o inventário e a compra da nova coleção é feita "no feeling".</p>
+  <p>Fechar o ano é transformar doze meses de movimento em três respostas simples: <strong>quanto a loja tem</strong> (estoque e dinheiro), <strong>quanto ela ganhou</strong> (margem e resultado) e <strong>o que fazer diferente</strong> (metas e compras). Nada disso exige um balanço contábil sofisticado, mas exige dados organizados.</p>
+  <div class="grid">
+    <div class="card"><h3>📦 Estoque real</h3><p>Saldo do sistema conferido com a prateleira, com ajustes registrados e explicados.</p></div>
+    <div class="card"><h3>💰 Dinheiro conferido</h3><p>Caixa, contas a receber e a pagar fechados até o último dia do ano.</p></div>
+    <div class="card"><h3>📊 Números lidos</h3><p>O que vendeu, o que deu margem e o que ficou parado ao longo do ano.</p></div>
+    <div class="card"><h3>🗓️ Plano pronto</h3><p>Metas por mês, verba de compra e calendário de datas fortes definidos.</p></div>
+  </div>
+
+  <h2>Estoque: contar, ajustar e separar o que ficou parado</h2>
+  <p>O inventário de fim de ano é a base de todo o resto. Sem ele, a margem calculada é chute e a compra do próximo ano parte de um saldo que não existe. A boa notícia é que não precisa ser uma maratona de uma noite inteira com a loja fechada.</p>
+  <ol class="passos">
+    <li><strong>Divida a loja em setores</strong> e conte um por vez, começando pelos produtos de maior valor, que são os que mais distorcem o resultado quando estão errados.</li>
+    <li><strong>Use leitor ou coletor de código de barras</strong> para contar. Digitar quantidade de memória é a origem da maioria das diferenças.</li>
+    <li><strong>Lance a contagem no sistema no mesmo dia</strong>, antes que novas vendas e trocas mudem o saldo do setor contado.</li>
+    <li><strong>Ajuste com motivo:</strong> avaria, perda, erro de cadastro ou troca não registrada. Um ajuste sem motivo esconde o problema para o ano seguinte.</li>
+    <li><strong>Separe o estoque parado:</strong> tudo o que não vendeu nos últimos meses vai para uma lista própria, que vira promoção, kit ou devolução negociada com o fornecedor.</li>
+  </ol>
+  <div class="destaque"><strong>Atenção às trocas do Natal:</strong> antes de contar, registre todas as trocas e devoluções pendentes. Peça que voltou para a loja e não entrou no sistema vira "sobra" no inventário e bagunça o custo.</div>
+
+  <h2>Caixa e financeiro: o que a loja ganhou de verdade no ano</h2>
+  <p>Faturamento alto não é sinônimo de ano bom. O que importa é quanto sobrou depois de pagar mercadoria, aluguel, equipe, impostos e taxas de cartão. Para enxergar isso, o financeiro precisa estar fechado até 31 de dezembro.</p>
+  <ul>
+    <li><strong>Caixa do último dia conferido:</strong> gaveta, PIX, cartões e sangrias batendo com as vendas registradas.</li>
+    <li><strong>Contas a receber revisadas:</strong> o que está atrasado no crediário ou no boleto entra numa lista de cobrança para janeiro, com prioridade para os valores maiores.</li>
+    <li><strong>Contas a pagar em dia no sistema:</strong> boletos de fornecedores das compras de fim de ano lançados com vencimento, para que o fluxo de janeiro e fevereiro não seja uma surpresa.</li>
+    <li><strong>Despesas fixas do ano somadas:</strong> aluguel, salários, energia, sistema, contador. É esse número que mostra o faturamento mínimo de cada mês do próximo ano.</li>
+  </ul>
+  <p>Com isso em mãos, o dono consegue responder sem planilha paralela se a loja deu lucro, em quais meses o caixa apertou e quanto precisa guardar para atravessar o começo do ano, que costuma ser mais fraco em vendas e mais pesado em contas.</p>
+
+  <h2>Os números do ano que valem uma conversa</h2>
+  <p>Não é preciso olhar cinquenta relatórios. Alguns poucos, comparados mês a mês, contam a história do ano e apontam onde mexer.</p>
+  <table>
+    <tr><th>Número</th><th>O que ele mostra</th><th>Decisão que ele ajuda a tomar</th></tr>
+    <tr><td>Faturamento por mês</td><td>Os meses fortes e os fracos do ano</td><td>Onde concentrar campanha e onde segurar compra</td></tr>
+    <tr><td>Margem por categoria</td><td>O que realmente dá dinheiro, não só o que vende muito</td><td>Que categoria ganha espaço na vitrine e na verba</td></tr>
+    <tr><td>Curva ABC de produtos</td><td>Os poucos itens que fazem a maior parte da venda</td><td>O que nunca pode faltar e o que pode sair do mix</td></tr>
+    <tr><td>Ticket médio</td><td>Quanto cada cliente gasta por compra</td><td>Metas de venda casada e kits para o balcão</td></tr>
+    <tr><td>Vendas por vendedor</td><td>Desempenho e padrão de cada pessoa da equipe</td><td>Treinamento, metas e comissão do próximo ano</td></tr>
+  </table>
+  <p>O exercício mais útil é sentar com esses números e escrever, em uma folha, três coisas que funcionaram e três que não funcionaram. Essa lista curta vale mais do que qualquer planejamento bonito que ninguém vai abrir de novo.</p>
+
+  <h2>Planejamento do novo ano com o sistema para lojas a favor</h2>
+  <p>Com o estoque contado e os números lidos, o planejamento deixa de ser desejo e vira conta. Comece pelo faturamento mínimo de cada mês (as despesas fixas divididas pela margem média) e só depois defina a meta que a loja quer alcançar.</p>
+  <ul>
+    <li><strong>Metas mês a mês:</strong> respeite a sazonalidade do ano que passou. Janeiro não precisa ter a mesma meta de dezembro.</li>
+    <li><strong>Verba de compra por categoria:</strong> mais dinheiro para o que gira e dá margem, menos para o que encalhou.</li>
+    <li><strong>Calendário de datas fortes:</strong> volta às aulas, Dia das Mães, Dia dos Namorados, Black Friday e Natal marcados com antecedência, com compra e campanha planejadas para cada uma.</li>
+    <li><strong>Cadastro revisado:</strong> aproveite o começo do ano para corrigir preços, descrições, códigos de barras e estoque mínimo dos produtos.</li>
+    <li><strong>Equipe alinhada:</strong> apresente as metas, explique como serão acompanhadas e combine a rotina de fechamento de caixa e de contagem para o ano todo.</li>
+  </ul>
+  <p>Aqui um bom sistema para lojas faz diferença: quando vendas, estoque e financeiro estão no mesmo lugar, o acompanhamento das metas deixa de ser trabalho extra. O dono abre o relatório da semana, compara com o plano e corrige a rota em fevereiro, e não só no próximo dezembro.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Preciso fechar a loja para fazer o inventário de fim de ano?</summary><p>Não necessariamente. Dá para contar por setor nos dias de movimento mais fraco, começando pelos itens de maior valor, e deixar para o último dia só o que ainda faltar. O importante é registrar a contagem no sistema logo em seguida e ajustar o saldo com motivo.</p></details>
+  <details><summary>Quais números do ano o dono da loja deve olhar primeiro?</summary><p>Faturamento mês a mês, margem por categoria, ticket médio, os produtos que mais venderam e os que ficaram parados, e o resultado do financeiro: quanto entrou, quanto saiu e o que ainda está para receber e pagar.</p></details>
+  <details><summary>O que levar para o contador no fechamento do ano?</summary><p>O inventário do estoque com quantidade e custo, as notas de entrada e saída do período e o resumo do financeiro. Combine o formato com o contador antes de dezembro acabar para não refazer nada em janeiro.</p></details>
+
+  <div class="cta">
+    <h2 style="margin-top:0">Feche o ano com os números da loja num lugar só</h2>
+    <p>O ERPPro é um sistema de gestão em nuvem para o varejo, no varejo brasileiro desde 1996. O estoque tem inventário e ajustes, o caixa e o financeiro reúnem contas a pagar e a receber, e os relatórios mostram curva ABC, margem e faturamento por loja, vendedor e produto em tempo real. O PDV2 continua vendendo mesmo sem internet, e o portal do contador ajuda a entregar o que ele precisa. Tudo com suporte humano pelo WhatsApp, treinamento vitalício e sem fidelidade. O teste vem depois de uma demonstração com a rotina da sua loja.</p>
+    <a href="https://erppro.com.br/">Conheça o sistema para lojas do ERPPro</a>
+  </div>
+</main>
+
+<footer>© ERPPro · Guia sobre fechamento do ano na loja</footer>
+</body>
+</html>
