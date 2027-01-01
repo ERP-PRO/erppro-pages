@@ -85,3 +85,4 @@ Dono: Adriano Fernandes (ERPPro). Responda a ele em português, direto, tom leve
 
 35. Comissão e metas de vendedores na loja de roupas: motivar a equipe sem perder margem (roupas)
 36. Fechamento do ano na loja: balanço, estoque e planejamento para o ano novo (lojas)
+37. Fidelizar clientes na loja de roupas: cadastro, cashback e recompra (roupas)
